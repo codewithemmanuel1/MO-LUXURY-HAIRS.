@@ -1,0 +1,2798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MO luxury Hairs — Premium Wigs & Hair Styling</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Raleway:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pearl:    '#FEFCF9',
+            plum:     '#4A1942',
+            plumDk:   '#321130',
+            plumLt:   '#F5EDF4',
+            champ:    '#D4AF6E',
+            champLt:  '#F5E9D0',
+            mauve:    '#C4A0B0',
+            blush:    '#FAF0F4',
+            ink:      '#1A1A1A',
+            mist:     '#F7F3F5',
+          },
+          fontFamily: {
+            headline: ['Playfair Display', 'serif'],
+            body:     ['Raleway', 'sans-serif'],
+            accent:   ['Cormorant Garamond', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { scroll-behavior: smooth; box-sizing: border-box; }
+
+    body {
+      background-color: #FEFCF9;
+      font-family: 'Raleway', sans-serif;
+      color: #1A1A1A;
+      overflow-x: hidden;
+    }
+
+    /* ---- LOADER ---- */
+    #loader { transition: opacity 0.9s ease, transform 0.9s ease; }
+
+    /* ---- NAVBAR ---- */
+    #navbar { transition: all 0.4s ease; }
+    #navbar.scrolled {
+      background-color: rgba(254, 252, 249, 0.98);
+      box-shadow: 0 2px 40px rgba(74, 25, 66, 0.08);
+      backdrop-filter: blur(16px);
+    }
+
+    /* ---- MOBILE MENU ---- */
+    #mobile-menu {
+      transition: max-height 0.4s ease, opacity 0.3s ease;
+      max-height: 0; opacity: 0; overflow: hidden;
+    }
+    #mobile-menu.open { max-height: 500px; opacity: 1; }
+
+    /* ---- ANIMATIONS ---- */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50%       { transform: translateY(-8px); }
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes shimmer {
+      0%   { background-position: -200% center; }
+      100% { background-position:  200% center; }
+    }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    @keyframes pulse-ring {
+      0%   { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(212,175,110,0.4); }
+      70%  { transform: scale(1);    box-shadow: 0 0 0 10px rgba(212,175,110,0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(212,175,110,0); }
+    }
+
+    .champ-shimmer {
+      background: linear-gradient(90deg, #4A1942, #D4AF6E, #4A1942, #C4A0B0, #4A1942);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmer 4s linear infinite;
+    }
+
+    .float-anim { animation: float 4s ease-in-out infinite; }
+    .pulse-ring { animation: pulse-ring 2s ease-in-out infinite; }
+
+    /* ---- DIVIDER ---- */
+    .champ-line {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(to right, transparent, #D4AF6E, transparent);
+    }
+
+    /* ---- MARQUEE ---- */
+    .marquee-track {
+      display: flex;
+      animation: marquee 25s linear infinite;
+      width: max-content;
+    }
+
+    /* ---- CARD HOVER ---- */
+    .hair-card {
+      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .hair-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 60px rgba(74, 25, 66, 0.12);
+    }
+
+    /* ---- SCROLLBAR ---- */
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-track { background: #FEFCF9; }
+    ::-webkit-scrollbar-thumb { background: #4A1942; }
+
+    /* ---- INPUT FOCUS ---- */
+    input:focus, select:focus, textarea:focus {
+      border-color: #4A1942 !important;
+      box-shadow: 0 0 0 3px rgba(74,25,66,0.06);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ========== PAGE LOADER ========== -->
+<div id="loader" class="fixed inset-0 z-[9999] bg-pearl flex flex-col items-center justify-center gap-8">
+
+  <!-- Soft background blobs -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-blush/80 -translate-y-1/3 translate-x-1/3"></div>
+    <div class="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full bg-champLt/50 translate-y-1/3 -translate-x-1/3"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] rounded-full bg-plumLt/60"></div>
+  </div>
+
+  <!-- Logo mark -->
+  <div class="relative z-10 flex flex-col items-center gap-4" style="animation: fadeUp 0.7s ease forwards;">
+    <!-- Crown icon -->
+    <div class="relative w-16 h-16 rounded-full bg-plumLt border-2 border-plum/15 flex items-center justify-center pulse-ring">
+      <i class="fas fa-crown text-champ text-2xl"></i>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <span class="font-headline text-3xl text-plum tracking-wide">MO luxury Hairs</span>
+      <span class="font-body text-[9px] tracking-[0.5em] uppercase text-champ">Premium Hair & Styling</span>
+    </div>
+  </div>
+
+  <!-- Spinning loader -->
+  <div class="relative w-14 h-14 z-10">
+    <div class="absolute inset-0 rounded-full border-2 border-plumLt"></div>
+    <div class="absolute inset-0 rounded-full border-t-2 border-plum" style="animation: spin 1s linear infinite;"></div>
+    <div class="absolute inset-2 rounded-full border border-champLt"></div>
+    <div class="absolute inset-2 rounded-full border-b border-champ" style="animation: spin 1.8s linear infinite;"></div>
+    <div class="absolute inset-0 flex items-center justify-center">
+      <div class="w-2 h-2 rounded-full bg-champ animate-pulse"></div>
+    </div>
+  </div>
+
+  <!-- Text & bar -->
+  <div class="flex flex-col items-center gap-3 z-10">
+    <p class="font-body text-[10px] tracking-[0.5em] uppercase text-plum/30" id="loader-text">Loading...</p>
+    <div class="w-48 h-0.5 bg-plumLt overflow-hidden">
+      <div id="loader-bar" class="h-full bg-gradient-to-r from-plum via-champ to-plum"
+        style="width:0%; transition: width 0.3s ease;"></div>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- ========== NAVBAR ========== -->
+<nav id="navbar" class="fixed top-0 left-0 w-full z-50 px-6 md:px-16 py-4 flex items-center justify-between bg-pearl/95">
+
+  <!-- Logo -->
+  <a href="#" class="flex items-center gap-3 group">
+    <div class="w-9 h-9 rounded-full bg-plumLt flex items-center justify-center group-hover:bg-plum transition-all duration-300">
+      <i class="fas fa-crown text-champ text-sm"></i>
+    </div>
+    <div class="flex flex-col leading-none">
+      <span class="font-headline text-lg text-plum tracking-wide group-hover:champ-shimmer transition-all duration-300">MO luxury Hairs</span>
+      <span class="font-body text-[8px] tracking-[0.35em] uppercase text-champ/70 mt-0.5">Premium Hair & Styling</span>
+    </div>
+  </a>
+
+  <!-- Desktop Nav -->
+  <ul class="hidden md:flex items-center gap-8 font-body text-[11px] tracking-[0.2em] uppercase text-ink/50">
+    <li><a href="#services" class="hover:text-plum transition-colors duration-300 hover:tracking-[0.25em]">Services</a></li>
+    <li><a href="#collections" class="hover:text-plum transition-colors duration-300 hover:tracking-[0.25em]">Collections</a></li>
+    <li><a href="#booking" class="hover:text-plum transition-colors duration-300 hover:tracking-[0.25em]">Book</a></li>
+    <li><a href="#about" class="hover:text-plum transition-colors duration-300 hover:tracking-[0.25em]">About</a></li>
+    <li><a href="#gallery" class="hover:text-plum transition-colors duration-300 hover:tracking-[0.25em]">Gallery</a></li>
+    <li><a href="#contact" class="hover:text-plum transition-colors duration-300 hover:tracking-[0.25em]">Contact</a></li>
+  </ul>
+
+  <!-- Right -->
+  <div class="hidden md:flex items-center gap-4">
+    <button class="text-ink/30 hover:text-plum transition-colors duration-300">
+      <i class="fas fa-search text-sm"></i>
+    </button>
+    <a href="#booking"
+      class="font-body text-[10px] tracking-[0.2em] uppercase px-6 py-2.5 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-md shadow-plum/20">
+      Book Now
+    </a>
+  </div>
+
+  <!-- Hamburger -->
+  <button id="menu-btn" class="md:hidden text-plum text-xl focus:outline-none">
+    <i class="fas fa-bars" id="menu-icon"></i>
+  </button>
+
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="fixed top-[68px] left-0 w-full bg-pearl z-40 px-8 py-6 flex flex-col gap-5 font-body text-[11px] tracking-[0.25em] uppercase text-ink/50 border-b border-plum/8 shadow-lg shadow-plum/5">
+  <a href="#services"    class="hover:text-plum transition-colors py-1" onclick="closeMenu()">Services</a>
+  <a href="#collections" class="hover:text-plum transition-colors py-1" onclick="closeMenu()">Collections</a>
+  <a href="#booking"     class="hover:text-plum transition-colors py-1" onclick="closeMenu()">Book</a>
+  <a href="#about"       class="hover:text-plum transition-colors py-1" onclick="closeMenu()">About</a>
+  <a href="#gallery"     class="hover:text-plum transition-colors py-1" onclick="closeMenu()">Gallery</a>
+  <a href="#contact"     class="hover:text-plum transition-colors py-1" onclick="closeMenu()">Contact</a>
+  <a href="#booking" onclick="closeMenu()"
+    class="mt-2 text-center bg-plum text-pearl py-3 hover:bg-plumDk transition-all duration-300">
+    Book Now
+  </a>
+</div>
+
+
+<!-- ========== MAIN ========== -->
+<main>
+  <!-- Sections go here step by step -->
+
+   <!-- ========== HERO SECTION ========== -->
+<section id="home" class="relative min-h-screen flex items-center overflow-hidden bg-pearl pt-20">
+
+  <!-- Soft background shapes -->
+  <div class="absolute inset-0 z-0 overflow-hidden">
+    <div class="absolute -top-20 -right-20 w-[600px] h-[600px] rounded-full bg-blush/60"></div>
+    <div class="absolute bottom-0 -left-20 w-[500px] h-[500px] rounded-full bg-champLt/40"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full bg-plumLt/30"></div>
+  </div>
+
+  <!-- Subtle dot pattern -->
+  <div class="absolute inset-0 z-0 opacity-[0.025]"
+    style="background-image: radial-gradient(#4A1942 1px, transparent 1px);
+           background-size: 28px 28px;">
+  </div>
+
+  <!-- Floating dots -->
+  <div class="absolute top-32 right-1/4 w-2 h-2 rounded-full bg-champ/40 animate-pulse"></div>
+  <div class="absolute top-56 left-1/4 w-1.5 h-1.5 rounded-full bg-plum/20 animate-pulse delay-500"></div>
+  <div class="absolute bottom-40 right-1/3 w-1 h-1 rounded-full bg-mauve/50 animate-pulse delay-1000"></div>
+  <div class="absolute bottom-60 left-1/5 w-2 h-2 rounded-full bg-champ/30 animate-pulse delay-700"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-16 grid md:grid-cols-2 gap-12 items-center py-24 w-full">
+
+    <!-- Left: Text -->
+    <div class="flex flex-col gap-8" style="animation: fadeUp 1s ease forwards;">
+
+      <!-- Tag -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-px bg-champ"></div>
+        <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">Premium Hair Vendor</span>
+        <div class="w-2 h-2 rounded-full bg-champ animate-pulse"></div>
+      </div>
+
+      <!-- Headline -->
+      <div class="flex flex-col gap-1">
+        <h1 class="font-headline text-5xl md:text-7xl text-ink leading-[1.05]">
+          Your Crown,
+        </h1>
+        <h1 class="font-headline text-5xl md:text-7xl italic text-plum leading-[1.05]">
+          Your Glory.
+        </h1>
+        <h1 class="font-headline text-5xl md:text-7xl text-ink/15 leading-[1.05]">
+          Your Style.
+        </h1>
+      </div>
+
+      <!-- Sub -->
+      <p class="font-accent italic text-lg text-ink/45 max-w-md leading-relaxed">
+        Premium wigs, frontal installations & luxury hair styling — 
+        because every woman deserves to feel like royalty.
+      </p>
+
+      <!-- Service Pills -->
+      <div class="flex flex-wrap gap-2">
+        <span class="font-body text-[10px] tracking-widest uppercase px-4 py-2 bg-plumLt text-plum border border-plum/10">
+          <i class="fas fa-crown text-champ text-xs mr-2"></i>Wigs
+        </span>
+        <span class="font-body text-[10px] tracking-widest uppercase px-4 py-2 bg-plumLt text-plum border border-plum/10">
+          <i class="fas fa-magic text-champ text-xs mr-2"></i>Frontals
+        </span>
+        <span class="font-body text-[10px] tracking-widest uppercase px-4 py-2 bg-plumLt text-plum border border-plum/10">
+          <i class="fas fa-cut text-champ text-xs mr-2"></i>Styling
+        </span>
+        <span class="font-body text-[10px] tracking-widests uppercase px-4 py-2 bg-champLt text-ink/60 border border-champ/15">
+          <i class="fas fa-spa text-champ text-xs mr-2"></i>Treatments
+        </span>
+      </div>
+
+      <!-- CTAs -->
+      <div class="flex flex-wrap gap-4">
+        <a href="#booking"
+          class="font-body text-[10px] tracking-[0.25em] uppercase px-8 py-4 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-lg shadow-plum/25">
+          Book a Session
+        </a>
+        <a href="#collections"
+          class="font-body text-[10px] tracking-[0.25em] uppercase px-8 py-4 border border-plum/25 text-plum hover:bg-plumLt transition-all duration-300">
+          Shop Wigs
+        </a>
+      </div>
+
+      <!-- Stats -->
+      <div class="flex gap-8 pt-6 border-t border-ink/6">
+        <div>
+          <p class="font-headline text-3xl text-plum">300+</p>
+          <p class="font-body text-[9px] tracking-[0.35em] uppercase text-ink/30 mt-1">Happy Clients</p>
+        </div>
+        <div class="w-px bg-ink/6"></div>
+        <div>
+          <p class="font-headline text-3xl text-plum">50+</p>
+          <p class="font-body text-[9px] tracking-[0.35em] uppercase text-ink/30 mt-1">Wig Styles</p>
+        </div>
+        <div class="w-px bg-ink/6"></div>
+        <div>
+          <p class="font-headline text-3xl text-plum">5★</p>
+          <p class="font-body text-[9px] tracking-[0.35em] uppercase text-ink/30 mt-1">Rated</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right: Image Composition -->
+    <div class="relative flex justify-center items-center" style="animation: fadeIn 1.3s ease forwards;">
+
+      <!-- Main image frame -->
+      <div class="relative w-72 md:w-80 h-[500px] md:h-[560px]">
+
+        <!-- Decorative back frame -->
+        <div class="absolute top-4 right-4 w-full h-full bg-plumLt/60 border border-plum/10"></div>
+
+        <!-- Main image -->
+        <div class="relative w-full h-full overflow-hidden shadow-2xl shadow-plum/15 border-2 border-white z-10">
+          <img
+            src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80"
+            alt="MO luxury Hairs"
+            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/50 via-transparent to-transparent"></div>
+
+          <!-- Image label -->
+          <div class="absolute bottom-6 left-6 z-10">
+            <p class="font-body text-[9px] tracking-[0.4em] uppercase text-champ/80">Luxury Collection</p>
+            <p class="font-headline text-xl text-pearl mt-1">2025 Styles</p>
+          </div>
+        </div>
+
+        <!-- Floating card top left -->
+        <div class="absolute -left-10 top-10 bg-pearl border border-plum/8 px-5 py-4 shadow-xl shadow-plum/10 z-20 float-anim">
+          <p class="font-body text-[9px] tracking-[0.4em] uppercase text-champ">New Arrival</p>
+          <p class="font-headline text-base text-plum mt-1">HD Lace Wigs 👑</p>
+        </div>
+
+        <!-- Floating card bottom right -->
+        <div class="absolute -right-8 bottom-16 bg-plum px-5 py-4 shadow-xl z-20">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-pearl/50">Book Today</p>
+          <p class="font-headline text-lg text-champ mt-1">Free Install</p>
+        </div>
+
+        <!-- Small thumbnail -->
+        <div class="absolute -right-6 top-8 w-24 h-28 overflow-hidden shadow-lg border-2 border-white z-20 hidden md:block">
+          <img
+            src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=200&q=80"
+            alt="Wig Style"
+            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700"/>
+        </div>
+
+      </div>
+
+      <!-- Decorative rings -->
+      <div class="absolute -bottom-8 -left-8 w-32 h-32 rounded-full border-2 border-dashed border-plum/10 hidden md:block"></div>
+      <div class="absolute -top-4 right-20 w-16 h-16 rounded-full border border-champ/20 hidden md:block"></div>
+
+    </div>
+  </div>
+
+  <!-- Marquee Strip -->
+  <div class="absolute bottom-0 left-0 w-full overflow-hidden bg-plum py-3 z-10">
+    <div class="marquee-track">
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">HD Lace Wigs</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Frontal Installation</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Wig Styling</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Closure Wigs</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Human Hair</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Bone Straight</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Body Wave</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Deep Wave</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <!-- Repeat for seamless loop -->
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">HD Lace Wigs</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Frontal Installation</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Wig Styling</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Closure Wigs</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Human Hair</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Bone Straight</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Body Wave</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+      <span class="font-body text-[10px] tracking-[0.4em] uppercase text-pearl/30 mx-8">Deep Wave</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-champ inline-block mx-3 mt-1 shrink-0"></span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ========== SERVICES SECTION ========== -->
+<section id="services" class="relative py-24 md:py-36 bg-pearl overflow-hidden">
+
+  <div class="absolute top-0 left-0 champ-line"></div>
+
+  <!-- Decorative shapes -->
+  <div class="absolute top-0 right-0 w-72 h-72 rounded-full bg-blush/50 -translate-y-1/2 translate-x-1/2"></div>
+  <div class="absolute bottom-0 left-0 w-56 h-56 rounded-full bg-champLt/40 translate-y-1/2 -translate-x-1/2"></div>
+
+  <!-- Big bg text -->
+  <div class="absolute top-1/2 -translate-y-1/2 right-0 font-headline text-[150px] md:text-[220px] text-plum/[0.03] select-none pointer-events-none leading-none tracking-widest italic">
+    BEAUTY
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10">
+
+    <!-- Header -->
+    <div class="flex flex-col items-center text-center gap-5 mb-16">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-px bg-champ"></div>
+        <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">What We Offer</span>
+        <div class="w-8 h-px bg-champ"></div>
+      </div>
+      <h2 class="font-headline text-4xl md:text-6xl text-ink leading-tight">
+        Our <span class="italic text-plum">Signature</span> Services
+      </h2>
+      <p class="font-accent italic text-lg text-ink/40 max-w-xl leading-relaxed">
+        From premium wig installs to full glam styling — 
+        we handle every strand with love and expertise.
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Service 1 — Wig Installation -->
+      <div class="hair-card group relative bg-white border border-plum/8 p-8 hover:border-plum/20 transition-all duration-500">
+        <!-- Top accent line -->
+        <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+
+        <div class="w-14 h-14 rounded-full bg-plumLt flex items-center justify-center mb-6 group-hover:bg-plum transition-colors duration-300">
+          <i class="fas fa-crown text-champ text-xl"></i>
+        </div>
+
+        <h3 class="font-headline text-2xl text-ink mb-3">Wig Installation</h3>
+        <p class="font-body text-sm text-ink/40 leading-relaxed mb-6">
+          Professional HD lace wig installation with natural hairline customization. 
+          Bleached knots, plucked & styled to perfection.
+        </p>
+
+        <div class="flex items-center justify-between pt-5 border-t border-ink/6">
+          <span class="font-headline text-2xl text-plum">₦15,000</span>
+          <span class="font-body text-[10px] tracking-widest uppercase text-ink/30">60 mins</span>
+        </div>
+
+        <a href="#booking"
+          class="mt-5 inline-flex items-center gap-2 font-body text-[10px] tracking-widest uppercase text-plum/50 hover:text-plum transition-colors duration-300 group-hover:gap-3">
+          Book Now <i class="fas fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <!-- Service 2 — Frontal Install (Featured) -->
+      <div class="hair-card group relative bg-plum border border-plum p-8 hover:border-champ/50 transition-all duration-500">
+        <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-champ via-pearl to-champ"></div>
+
+        <!-- Popular badge -->
+        <div class="absolute top-4 right-4 bg-champ px-3 py-1">
+          <span class="font-body text-[9px] tracking-widest uppercase text-plum">Most Popular</span>
+        </div>
+
+        <div class="w-14 h-14 rounded-full bg-champ/20 flex items-center justify-center mb-6 group-hover:bg-champ/30 transition-colors duration-300">
+          <i class="fas fa-magic text-champ text-xl"></i>
+        </div>
+
+        <h3 class="font-headline text-2xl text-pearl mb-3">Frontal Installation</h3>
+        <p class="font-body text-sm text-pearl/50 leading-relaxed mb-6">
+          Full lace frontal sew-in with glueless or glue method. 
+          Natural melt finish, baby hair styling & hold that lasts weeks.
+        </p>
+
+        <div class="flex items-center justify-between pt-5 border-t border-pearl/10">
+          <span class="font-headline text-2xl text-champ">₦25,000</span>
+          <span class="font-body text-[10px] tracking-widest uppercase text-pearl/30">90 mins</span>
+        </div>
+
+        <a href="#booking"
+          class="mt-5 inline-flex items-center gap-2 font-body text-[10px] tracking-widest uppercase text-champ hover:text-pearl transition-colors duration-300 group-hover:gap-3">
+          Book Now <i class="fas fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <!-- Service 3 — Wig Styling -->
+      <div class="hair-card group relative bg-white border border-plum/8 p-8 hover:border-plum/20 transition-all duration-500">
+        <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+
+        <div class="w-14 h-14 rounded-full bg-plumLt flex items-center justify-center mb-6 group-hover:bg-plum transition-colors duration-300">
+          <i class="fas fa-cut text-champ text-xl group-hover:text-champ"></i>
+        </div>
+
+        <h3 class="font-headline text-2xl text-ink mb-3">Wig Styling</h3>
+        <p class="font-body text-sm text-ink/40 leading-relaxed mb-6">
+          Custom curling, straightening, coloring & cutting. 
+          Transform your wig into a masterpiece tailored to your face shape.
+        </p>
+
+        <div class="flex items-center justify-between pt-5 border-t border-ink/6">
+          <span class="font-headline text-2xl text-plum">₦10,000</span>
+          <span class="font-body text-[10px] tracking-widest uppercase text-ink/30">45 mins</span>
+        </div>
+
+        <a href="#booking"
+          class="mt-5 inline-flex items-center gap-2 font-body text-[10px] tracking-widest uppercase text-plum/50 hover:text-plum transition-colors duration-300 group-hover:gap-3">
+          Book Now <i class="fas fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <!-- Service 4 — Closure Install -->
+      <div class="hair-card group relative bg-white border border-plum/8 p-8 hover:border-plum/20 transition-all duration-500">
+        <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+
+        <div class="w-14 h-14 rounded-full bg-plumLt flex items-center justify-center mb-6 group-hover:bg-plum transition-colors duration-300">
+          <i class="fas fa-star text-champ text-xl"></i>
+        </div>
+
+        <h3 class="font-headline text-2xl text-ink mb-3">Closure Install</h3>
+        <p class="font-body text-sm text-ink/40 leading-relaxed mb-6">
+          4x4 and 5x5 closure sew-in with seamless blending. 
+          Perfect for a protective style that looks completely natural.
+        </p>
+
+        <div class="flex items-center justify-between pt-5 border-t border-ink/6">
+          <span class="font-headline text-2xl text-plum">₦18,000</span>
+          <span class="font-body text-[10px] tracking-widest uppercase text-ink/30">75 mins</span>
+        </div>
+
+        <a href="#booking"
+          class="mt-5 inline-flex items-center gap-2 font-body text-[10px] tracking-widest uppercase text-plum/50 hover:text-plum transition-colors duration-300 group-hover:gap-3">
+          Book Now <i class="fas fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <!-- Service 5 — Hair Treatment -->
+      <div class="hair-card group relative bg-white border border-plum/8 p-8 hover:border-plum/20 transition-all duration-500">
+        <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+
+        <div class="w-14 h-14 rounded-full bg-plumLt flex items-center justify-center mb-6 group-hover:bg-plum transition-colors duration-300">
+          <i class="fas fa-spa text-champ text-xl"></i>
+        </div>
+
+        <h3 class="font-headline text-2xl text-ink mb-3">Hair Treatment</h3>
+        <p class="font-body text-sm text-ink/40 leading-relaxed mb-6">
+          Deep conditioning, steam treatment & protein therapy 
+          to restore moisture, shine and strength to your hair or wig.
+        </p>
+
+        <div class="flex items-center justify-between pt-5 border-t border-ink/6">
+          <span class="font-headline text-2xl text-plum">₦8,000</span>
+          <span class="font-body text-[10px] tracking-widest uppercase text-ink/30">30 mins</span>
+        </div>
+
+        <a href="#booking"
+          class="mt-5 inline-flex items-center gap-2 font-body text-[10px] tracking-widest uppercase text-plum/50 hover:text-plum transition-colors duration-300 group-hover:gap-3">
+          Book Now <i class="fas fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <!-- Service 6 — Consultation -->
+      <div class="hair-card group relative bg-champLt/40 border border-champ/15 p-8 hover:border-champ/40 transition-all duration-500">
+        <div class="absolute top-0 left-0 w-0 h-0.5 bg-champ group-hover:w-full transition-all duration-500"></div>
+
+        <div class="w-14 h-14 rounded-full bg-champLt flex items-center justify-center mb-6 group-hover:bg-champ/30 transition-colors duration-300">
+          <i class="fas fa-comments text-champ text-xl"></i>
+        </div>
+
+        <h3 class="font-headline text-2xl text-ink mb-3">Hair Consultation</h3>
+        <p class="font-body text-sm text-ink/40 leading-relaxed mb-6">
+          Not sure what style suits you? Book a one-on-one consultation 
+          and get a personalized hair plan crafted just for you.
+        </p>
+
+        <div class="flex items-center justify-between pt-5 border-t border-champ/15">
+          <span class="font-headline text-2xl text-plum">₦3,000</span>
+          <span class="font-body text-[10px] tracking-widest uppercase text-ink/30">20 mins</span>
+        </div>
+
+        <a href="#booking"
+          class="mt-5 inline-flex items-center gap-2 font-body text-[10px] tracking-widest uppercase text-plum/50 hover:text-plum transition-colors duration-300 group-hover:gap-3">
+          Book Now <i class="fas fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="mt-16 flex flex-col items-center gap-4 text-center">
+      <p class="font-accent italic text-lg text-ink/30">Ready to transform your look?</p>
+      <a href="#booking"
+        class="font-body text-[10px] tracking-[0.3em] uppercase px-10 py-4 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-lg shadow-plum/20">
+        Book Your Session Today 👑
+      </a>
+    </div>
+
+  </div>
+
+  <div class="absolute bottom-0 left-0 champ-line"></div>
+</section>
+
+
+
+<!-- ========== COLLECTIONS SECTION ========== -->
+<section id="collections" class="relative py-24 md:py-36 bg-blush overflow-hidden">
+
+  <div class="absolute top-0 left-0 champ-line"></div>
+
+  <!-- Decorative shapes -->
+  <div class="absolute top-0 right-0 w-80 h-80 rounded-full bg-pearl/80 -translate-y-1/2 translate-x-1/2"></div>
+  <div class="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-champLt/50 translate-y-1/2 -translate-x-1/2"></div>
+
+  <!-- Big bg text -->
+  <div class="absolute bottom-0 right-0 font-headline text-[120px] md:text-[200px] text-plum/[0.04] select-none pointer-events-none leading-none tracking-widest italic">
+    WIGS
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10">
+
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-12">
+      <div class="flex flex-col gap-5">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-px bg-champ"></div>
+          <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">Shop Our Range</span>
+        </div>
+        <h2 class="font-headline text-4xl md:text-6xl text-ink leading-tight">
+          Wig <span class="italic text-plum">Collections</span>
+        </h2>
+        <p class="font-accent italic text-base text-ink/40 max-w-sm leading-relaxed">
+          100% human hair. Premium quality. Every texture, every length.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap gap-2" id="wig-filters">
+        <button onclick="filterWigs('all')" data-wf="all"
+          class="wig-filter font-body text-[10px] tracking-[0.2em] uppercase px-5 py-2.5 bg-plum text-pearl border border-plum transition-all duration-300">
+          All
+        </button>
+        <button onclick="filterWigs('straight')" data-wf="straight"
+          class="wig-filter font-body text-[10px] tracking-[0.2em] uppercase px-5 py-2.5 border border-ink/15 text-ink/40 hover:border-plum hover:text-plum transition-all duration-300">
+          Straight
+        </button>
+        <button onclick="filterWigs('wavy')" data-wf="wavy"
+          class="wig-filter font-body text-[10px] tracking-[0.2em] uppercase px-5 py-2.5 border border-ink/15 text-ink/40 hover:border-plum hover:text-plum transition-all duration-300">
+          Wavy
+        </button>
+        <button onclick="filterWigs('curly')" data-wf="curly"
+          class="wig-filter font-body text-[10px] tracking-[0.2em] uppercase px-5 py-2.5 border border-ink/15 text-ink/40 hover:border-plum hover:text-plum transition-all duration-300">
+          Curly
+        </button>
+        <button onclick="filterWigs('colored')" data-wf="colored"
+          class="wig-filter font-body text-[10px] tracking-[0.2em] uppercase px-5 py-2.5 border border-ink/15 text-ink/40 hover:border-plum hover:text-plum transition-all duration-300">
+          Colored
+        </button>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5" id="wigs-grid">
+
+      <!-- Wig 1 -->
+      <div class="wig-card hair-card bg-white overflow-hidden border border-plum/8 group"
+        data-wcat="straight">
+        <div class="relative overflow-hidden h-56 md:h-72">
+          <img src="bone stright.jpeg"
+            alt="Bone Straight Wig"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <!-- Badge -->
+          <div class="absolute top-3 left-3 bg-plum text-pearl text-[9px] tracking-widest uppercase px-2 py-1">
+            Bestseller
+          </div>
+          <!-- Wishlist -->
+          <button class="absolute top-3 right-3 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 shadow">
+            <i class="fas fa-heart text-plum text-xs"></i>
+          </button>
+          <!-- Quick order -->
+          <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+            <button onclick="quickOrder('Bone Straight Wig','₦45,000')"
+              class="w-full font-body text-[9px] tracking-widest uppercase py-2.5 bg-champ text-plum hover:bg-pearl transition-all duration-300">
+              Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="p-4 border-t border-plum/6">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-champ mb-1">Straight • 20 inch</p>
+          <h4 class="font-headline text-lg text-ink mb-1">Bone Straight Wig</h4>
+          <p class="font-body text-xs text-ink/35 leading-relaxed mb-3">100% human hair, silky smooth texture.</p>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-xl text-plum">₦45,000</span>
+            <button onclick="quickOrder('Bone Straight Wig','₦45,000')"
+              class="font-body text-[9px] tracking-widest uppercase px-3 py-2 border border-plum/30 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+              Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wig 2 -->
+      <div class="wig-card hair-card bg-white overflow-hidden border border-plum/8 group"
+        data-wcat="wavy">
+        <div class="relative overflow-hidden h-56 md:h-72">
+          <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=400&q=80"
+            alt="Body Wave Wig"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute top-3 left-3 bg-champ text-plum text-[9px] tracking-widest uppercase px-2 py-1">
+            Hot
+          </div>
+          <button class="absolute top-3 right-3 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 shadow">
+            <i class="fas fa-heart text-plum text-xs"></i>
+          </button>
+          <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+            <button onclick="quickOrder('Body Wave Wig','₦52,000')"
+              class="w-full font-body text-[9px] tracking-widest uppercase py-2.5 bg-champ text-plum hover:bg-pearl transition-all duration-300">
+              Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="p-4 border-t border-plum/6">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-champ mb-1">Wavy • 22 inch</p>
+          <h4 class="font-headline text-lg text-ink mb-1">Body Wave Wig</h4>
+          <p class="font-body text-xs text-ink/35 leading-relaxed mb-3">Natural bounce & flow for everyday glam.</p>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-xl text-plum">₦52,000</span>
+            <button onclick="quickOrder('Body Wave Wig','₦52,000')"
+              class="font-body text-[9px] tracking-widest uppercase px-3 py-2 border border-plum/30 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+              Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wig 3 -->
+      <div class="wig-card hair-card bg-white overflow-hidden border border-plum/8 group"
+        data-wcat="curly">
+        <div class="relative overflow-hidden h-56 md:h-72">
+          <img src="deep wave wig.png"
+            alt="Deep Wave Wig"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute top-3 left-3 bg-plum text-pearl text-[9px] tracking-widest uppercase px-2 py-1">
+            New
+          </div>
+          <button class="absolute top-3 right-3 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 shadow">
+            <i class="fas fa-heart text-plum text-xs"></i>
+          </button>
+          <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+            <button onclick="quickOrder('Deep Wave Wig','₦58,000')"
+              class="w-full font-body text-[9px] tracking-widest uppercase py-2.5 bg-champ text-plum hover:bg-pearl transition-all duration-300">
+              Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="p-4 border-t border-plum/6">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-champ mb-1">Curly • 18 inch</p>
+          <h4 class="font-headline text-lg text-ink mb-1">Deep Wave Wig</h4>
+          <p class="font-body text-xs text-ink/35 leading-relaxed mb-3">Rich, voluminous deep wave pattern.</p>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-xl text-plum">₦58,000</span>
+            <button onclick="quickOrder('Deep Wave Wig','₦58,000')"
+              class="font-body text-[9px] tracking-widest uppercase px-3 py-2 border border-plum/30 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+              Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wig 4 -->
+      <div class="wig-card hair-card bg-white overflow-hidden border border-plum/8 group"
+        data-wcat="colored">
+        <div class="relative overflow-hidden h-56 md:h-72">
+          <img src="burgundy colored wig.png"
+            alt="Burgundy Wig"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute top-3 left-3 bg-champ text-plum text-[9px] tracking-widest uppercase px-2 py-1">
+            Trending
+          </div>
+          <button class="absolute top-3 right-3 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 shadow">
+            <i class="fas fa-heart text-plum text-xs"></i>
+          </button>
+          <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+            <button onclick="quickOrder('Burgundy Colored Wig','₦65,000')"
+              class="w-full font-body text-[9px] tracking-widest uppercase py-2.5 bg-champ text-plum hover:bg-pearl transition-all duration-300">
+              Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="p-4 border-t border-plum/6">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-champ mb-1">Colored • 24 inch</p>
+          <h4 class="font-headline text-lg text-ink mb-1">Burgundy Colored Wig</h4>
+          <p class="font-body text-xs text-ink/35 leading-relaxed mb-3">Vibrant burgundy tone on human hair.</p>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-xl text-plum">₦65,000</span>
+            <button onclick="quickOrder('Burgundy Colored Wig','₦65,000')"
+              class="font-body text-[9px] tracking-widest uppercase px-3 py-2 border border-plum/30 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+              Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wig 5 -->
+      <div class="wig-card hair-card bg-white overflow-hidden border border-plum/8 group"
+        data-wcat="straight">
+        <div class="relative overflow-hidden h-56 md:h-72">
+          <img src="silky stright wig.png"
+            alt="Silky Straight Wig"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <button class="absolute top-3 right-3 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 shadow">
+            <i class="fas fa-heart text-plum text-xs"></i>
+          </button>
+          <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+            <button onclick="quickOrder('Silky Straight Wig','₦48,000')"
+              class="w-full font-body text-[9px] tracking-widest uppercase py-2.5 bg-champ text-plum hover:bg-pearl transition-all duration-300">
+              Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="p-4 border-t border-plum/6">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-champ mb-1">Straight • 26 inch</p>
+          <h4 class="font-headline text-lg text-ink mb-1">Silky Straight Wig</h4>
+          <p class="font-body text-xs text-ink/35 leading-relaxed mb-3">Super glossy & smooth long straight style.</p>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-xl text-plum">₦48,000</span>
+            <button onclick="quickOrder('Silky Straight Wig','₦48,000')"
+              class="font-body text-[9px] tracking-widest uppercase px-3 py-2 border border-plum/30 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+              Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wig 6 -->
+      <div class="wig-card hair-card bg-white overflow-hidden border border-plum/8 group"
+        data-wcat="wavy">
+        <div class="relative overflow-hidden h-56 md:h-72">
+          <img src="loose wave wig.png"
+            alt="Loose Wave Wig"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute top-3 left-3 bg-plum text-pearl text-[9px] tracking-widest uppercase px-2 py-1">
+            Popular
+          </div>
+          <button class="absolute top-3 right-3 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 shadow">
+            <i class="fas fa-heart text-plum text-xs"></i>
+          </button>
+          <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+            <button onclick="quickOrder('Loose Wave Wig','₦55,000')"
+              class="w-full font-body text-[9px] tracking-widest uppercase py-2.5 bg-champ text-plum hover:bg-pearl transition-all duration-300">
+              Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="p-4 border-t border-plum/6">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-champ mb-1">Wavy • 20 inch</p>
+          <h4 class="font-headline text-lg text-ink mb-1">Loose Wave Wig</h4>
+          <p class="font-body text-xs text-ink/35 leading-relaxed mb-3">Effortless loose waves for a natural look.</p>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-xl text-plum">₦55,000</span>
+            <button onclick="quickOrder('Loose Wave Wig','₦55,000')"
+              class="font-body text-[9px] tracking-widest uppercase px-3 py-2 border border-plum/30 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+              Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wig 7 -->
+      <div class="wig-card hair-card bg-white overflow-hidden border border-plum/8 group"
+        data-wcat="curly">
+        <div class="relative overflow-hidden h-56 md:h-72">
+          <img src="kinky curly wig.png"
+            alt="Kinky Curly Wig"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute top-3 left-3 bg-champ text-plum text-[9px] tracking-widest uppercase px-2 py-1">
+            New
+          </div>
+          <button class="absolute top-3 right-3 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 shadow">
+            <i class="fas fa-heart text-plum text-xs"></i>
+          </button>
+          <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+            <button onclick="quickOrder('Kinky Curly Wig','₦60,000')"
+              class="w-full font-body text-[9px] tracking-widest uppercase py-2.5 bg-champ text-plum hover:bg-pearl transition-all duration-300">
+              Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="p-4 border-t border-plum/6">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-champ mb-1">Curly • 16 inch</p>
+          <h4 class="font-headline text-lg text-ink mb-1">Kinky Curly Wig</h4>
+          <p class="font-body text-xs text-ink/35 leading-relaxed mb-3">Defined curls with natural volume & texture.</p>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-xl text-plum">₦60,000</span>
+            <button onclick="quickOrder('Kinky Curly Wig','₦60,000')"
+              class="font-body text-[9px] tracking-widest uppercase px-3 py-2 border border-plum/30 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+              Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wig 8 -->
+      <div class="wig-card hair-card bg-white overflow-hidden border border-plum/8 group"
+        data-wcat="colored">
+        <div class="relative overflow-hidden h-56 md:h-72">
+          <img src="blonde highlight.png"
+            alt="Blonde Wig"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute top-3 left-3 bg-plum text-pearl text-[9px] tracking-widest uppercase px-2 py-1">
+            Exclusive
+          </div>
+          <button class="absolute top-3 right-3 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 shadow">
+            <i class="fas fa-heart text-plum text-xs"></i>
+          </button>
+          <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+            <button onclick="quickOrder('Blonde Highlight Wig','₦75,000')"
+              class="w-full font-body text-[9px] tracking-widest uppercase py-2.5 bg-champ text-plum hover:bg-pearl transition-all duration-300">
+              Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="p-4 border-t border-plum/6">
+          <p class="font-body text-[9px] tracking-[0.3em] uppercase text-champ mb-1">Colored • 22 inch</p>
+          <h4 class="font-headline text-lg text-ink mb-1">Blonde Highlight Wig</h4>
+          <p class="font-body text-xs text-ink/35 leading-relaxed mb-3">Stunning honey blonde highlights on dark base.</p>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-xl text-plum">₦75,000</span>
+            <button onclick="quickOrder('Blonde Highlight Wig','₦75,000')"
+              class="font-body text-[9px] tracking-widest uppercase px-3 py-2 border border-plum/30 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+              Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="mt-16 flex flex-col items-center gap-4 text-center">
+      <p class="font-accent italic text-lg text-ink/30">Want a custom length or texture?</p>
+      <a href="#booking"
+        class="font-body text-[10px] tracking-[0.3em] uppercase px-10 py-4 border border-plum text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+        Order a Custom Wig
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Quick Order Modal -->
+  <div id="quick-modal" class="fixed inset-0 z-[999] bg-ink/50 backdrop-blur-sm flex items-center justify-center hidden px-4">
+    <div class="relative bg-pearl w-full max-w-md p-8 shadow-2xl border border-plum/10">
+
+      <!-- Top accent -->
+      <div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-plum via-champ to-plum"></div>
+
+      <!-- Close -->
+      <button onclick="closeModal()"
+        class="absolute top-4 right-4 w-8 h-8 bg-plumLt flex items-center justify-center text-plum/50 hover:bg-plum hover:text-pearl transition-all duration-300">
+        <i class="fas fa-times text-xs"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-6">
+        <div class="w-10 h-10 rounded-full bg-plumLt flex items-center justify-center">
+          <i class="fas fa-crown text-champ text-sm"></i>
+        </div>
+        <div>
+          <p class="font-body text-[9px] tracking-[0.4em] uppercase text-champ">Quick Order</p>
+          <h3 class="font-headline text-xl text-ink" id="modal-product-name">Product</h3>
+          <p class="font-headline text-lg text-plum" id="modal-product-price">₦0</p>
+        </div>
+      </div>
+
+      <form onsubmit="submitQuickOrder(event)" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1.5">
+          <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Full Name *</label>
+          <input type="text" id="qo-name" required placeholder="Your full name"
+            class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink placeholder-ink/20 focus:outline-none transition-colors duration-300"/>
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Phone Number *</label>
+          <input type="tel" id="qo-phone" required placeholder="07XXXXXXXXX"
+            class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink placeholder-ink/20 focus:outline-none transition-colors duration-300"/>
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Delivery Address *</label>
+          <input type="text" id="qo-address" required placeholder="Your delivery address"
+            class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink placeholder-ink/20 focus:outline-none transition-colors duration-300"/>
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Length Preference</label>
+          <select id="qo-length"
+            class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink focus:outline-none transition-colors duration-300 appearance-none cursor-pointer">
+            <option>As displayed</option>
+            <option>14 inch</option>
+            <option>16 inch</option>
+            <option>18 inch</option>
+            <option>20 inch</option>
+            <option>22 inch</option>
+            <option>24 inch</option>
+            <option>26 inch</option>
+            <option>28 inch</option>
+            <option>30 inch</option>
+          </select>
+        </div>
+        <button type="submit"
+          class="w-full font-body text-[10px] tracking-[0.3em] uppercase py-4 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-lg shadow-plum/20 mt-2">
+          <span id="qo-btn">Order via WhatsApp 👑</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="absolute bottom-0 left-0 champ-line"></div>
+</section>
+
+<!-- ========== BOOKING SECTION ========== -->
+<section id="booking" class="relative py-24 md:py-36 bg-pearl overflow-hidden">
+
+  <div class="absolute top-0 left-0 champ-line"></div>
+
+  <!-- Decorative shapes -->
+  <div class="absolute top-0 right-0 w-80 h-80 rounded-full bg-blush/60 -translate-y-1/2 translate-x-1/2"></div>
+  <div class="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-champLt/40 translate-y-1/2 -translate-x-1/2"></div>
+
+  <!-- Big bg text -->
+  <div class="absolute top-1/2 -translate-y-1/2 left-0 font-headline text-[150px] md:text-[220px] text-plum/[0.03] select-none pointer-events-none leading-none tracking-widest italic">
+    BOOK
+  </div>
+
+  <!-- Dot pattern -->
+  <div class="absolute inset-0 opacity-[0.02]"
+    style="background-image: radial-gradient(#4A1942 1px, transparent 1px);
+           background-size: 28px 28px;">
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10">
+
+    <!-- Header -->
+    <div class="flex flex-col items-center text-center gap-5 mb-16">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-px bg-champ"></div>
+        <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">Reserve Your Spot</span>
+        <div class="w-8 h-px bg-champ"></div>
+      </div>
+      <h2 class="font-headline text-4xl md:text-6xl text-ink leading-tight">
+        Book a <span class="italic text-plum">Session</span>
+      </h2>
+      <p class="font-accent italic text-lg text-ink/40 max-w-xl leading-relaxed">
+        Choose your service, pick your date & time — 
+        and leave the rest to us. Your crown awaits. 👑
+      </p>
+    </div>
+
+    <!-- Layout -->
+    <div class="grid md:grid-cols-5 gap-10 items-start">
+
+      <!-- Left Panel -->
+      <div class="md:col-span-2 flex flex-col gap-6">
+
+        <!-- Why Book With Us -->
+        <div class="bg-plum p-8 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-champ via-pearl to-champ"></div>
+          <div class="absolute -right-8 -bottom-8 w-32 h-32 rounded-full bg-pearl/5"></div>
+          <div class="absolute -left-4 -top-4 w-20 h-20 rounded-full bg-champ/5"></div>
+
+          <h3 class="font-headline text-2xl text-pearl mb-7 relative z-10">Why Book With Us</h3>
+
+          <div class="flex flex-col gap-5 relative z-10">
+            <div class="flex items-start gap-4">
+              <div class="w-9 h-9 rounded-full bg-champ/20 flex items-center justify-center shrink-0">
+                <i class="fas fa-crown text-champ text-xs"></i>
+              </div>
+              <div>
+                <p class="font-body text-sm text-pearl/80">Expert Stylists</p>
+                <p class="font-body text-xs text-pearl/30 mt-0.5 leading-relaxed">Professional hair artists with 5+ years experience.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-9 h-9 rounded-full bg-champ/20 flex items-center justify-center shrink-0">
+                <i class="fas fa-clock text-champ text-xs"></i>
+              </div>
+              <div>
+                <p class="font-body text-sm text-pearl/80">Flexible Scheduling</p>
+                <p class="font-body text-xs text-pearl/30 mt-0.5 leading-relaxed">Morning, afternoon & evening slots available.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-9 h-9 rounded-full bg-champ/20 flex items-center justify-center shrink-0">
+                <i class="fas fa-shield-alt text-champ text-xs"></i>
+              </div>
+              <div>
+                <p class="font-body text-sm text-pearl/80">Premium Products Only</p>
+                <p class="font-body text-xs text-pearl/30 mt-0.5 leading-relaxed">We only use top-grade hair care products.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-9 h-9 rounded-full bg-champ/20 flex items-center justify-center shrink-0">
+                <i class="fas fa-star text-champ text-xs"></i>
+              </div>
+              <div>
+                <p class="font-body text-sm text-pearl/80">5-Star Experience</p>
+                <p class="font-body text-xs text-pearl/30 mt-0.5 leading-relaxed">Rated 5 stars by 300+ satisfied clients.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-9 h-9 rounded-full bg-champ/20 flex items-center justify-center shrink-0">
+                <i class="fas fa-spa text-champ text-xs"></i>
+              </div>
+              <div>
+                <p class="font-body text-sm text-pearl/80">Relaxing Atmosphere</p>
+                <p class="font-body text-xs text-pearl/30 mt-0.5 leading-relaxed">A luxury experience from start to finish.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Quick Links -->
+        <div class="flex flex-col gap-3">
+          <p class="font-body text-[9px] tracking-[0.5em] uppercase text-ink/25">Prefer to reach us?</p>
+          <a href="https://wa.me/2347076229524" target="_blank"
+            class="flex items-center gap-3 px-5 py-4 bg-[#25D366]/8 border border-[#25D366]/20 text-[#25D366] hover:bg-[#25D366]/15 transition-all duration-300">
+            <i class="fab fa-whatsapp text-xl"></i>
+            <div>
+              <p class="font-body text-sm font-medium">Chat on WhatsApp</p>
+              <p class="font-body text-[10px] text-[#25D366]/50 mt-0.5">07076229524</p>
+            </div>
+          </a>
+          <a href="mailto:jakesame7@gmail.com"
+            class="flex items-center gap-3 px-5 py-4 bg-plumLt border border-plum/10 text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+            <i class="fas fa-envelope text-sm"></i>
+            <div>
+              <p class="font-body text-sm font-medium">Send an Email</p>
+              <p class="font-body text-[10px] text-plum/40 mt-0.5 group-hover:text-pearl/50">jakesame7@gmail.com</p>
+            </div>
+          </a>
+          <a href="tel:+2347076229524"
+            class="flex items-center gap-3 px-5 py-4 bg-champLt/50 border border-champ/15 text-ink/50 hover:border-champ hover:text-ink transition-all duration-300">
+            <i class="fas fa-phone text-champ text-sm"></i>
+            <div>
+              <p class="font-body text-sm font-medium">Call Us</p>
+              <p class="font-body text-[10px] text-ink/30 mt-0.5">07076229524</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Availability Card -->
+        <div class="bg-mist border border-plum/8 p-6 relative">
+          <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-plum via-champ to-transparent"></div>
+          <p class="font-headline text-lg text-ink mb-4">Working Hours</p>
+          <div class="flex flex-col gap-0">
+            <div class="flex justify-between py-2.5 border-b border-ink/6">
+              <span class="font-body text-xs text-ink/45">Monday — Friday</span>
+              <span class="font-body text-xs text-plum font-medium">8am — 7pm</span>
+            </div>
+            <div class="flex justify-between py-2.5 border-b border-ink/6">
+              <span class="font-body text-xs text-ink/45">Saturday</span>
+              <span class="font-body text-xs text-plum font-medium">7am — 8pm</span>
+            </div>
+            <div class="flex justify-between py-2.5">
+              <span class="font-body text-xs text-ink/45">Sunday</span>
+              <span class="font-body text-xs text-plum font-medium">10am — 5pm</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 mt-4 pt-4 border-t border-ink/6">
+            <div class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
+            <p class="font-body text-xs text-ink/40">Currently accepting bookings</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right: Booking Form -->
+      <div class="md:col-span-3 bg-white border border-plum/8 p-8 md:p-10 relative shadow-xl shadow-plum/5">
+
+        <!-- Top accent -->
+        <div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-plum via-champ to-plum"></div>
+
+        <h3 class="font-headline text-2xl text-ink mb-8">Fill Your Details</h3>
+
+        <form id="booking-form" onsubmit="submitBooking(event)" class="flex flex-col gap-5">
+
+          <!-- Name & Phone -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="flex flex-col gap-2">
+              <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Full Name *</label>
+              <input type="text" id="b-name" required placeholder="Your full name"
+                class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink placeholder-ink/20 focus:outline-none transition-colors duration-300"/>
+            </div>
+            <div class="flex flex-col gap-2">
+              <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Phone Number *</label>
+              <input type="tel" id="b-phone" required placeholder="07XXXXXXXXX"
+                class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink placeholder-ink/20 focus:outline-none transition-colors duration-300"/>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="flex flex-col gap-2">
+            <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Email Address</label>
+            <input type="email" id="b-email" placeholder="your@email.com"
+              class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink placeholder-ink/20 focus:outline-none transition-colors duration-300"/>
+          </div>
+
+          <!-- Service -->
+          <div class="flex flex-col gap-2">
+            <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Select Service *</label>
+            <select id="b-service" required
+              class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink focus:outline-none transition-colors duration-300 appearance-none cursor-pointer">
+              <option value="" disabled selected>Choose a service...</option>
+              <option value="Wig Installation">Wig Installation — ₦15,000 (60 mins)</option>
+              <option value="Frontal Installation">Frontal Installation — ₦25,000 (90 mins)</option>
+              <option value="Wig Styling">Wig Styling — ₦10,000 (45 mins)</option>
+              <option value="Closure Install">Closure Install — ₦18,000 (75 mins)</option>
+              <option value="Hair Treatment">Hair Treatment — ₦8,000 (30 mins)</option>
+              <option value="Hair Consultation">Hair Consultation — ₦3,000 (20 mins)</option>
+            </select>
+          </div>
+
+          <!-- Date & Time -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="flex flex-col gap-2">
+              <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Preferred Date *</label>
+              <input type="date" id="b-date" required
+                class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink focus:outline-none transition-colors duration-300"/>
+            </div>
+            <div class="flex flex-col gap-2">
+              <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Preferred Time *</label>
+              <select id="b-time" required
+                class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink focus:outline-none transition-colors duration-300 appearance-none cursor-pointer">
+                <option value="" disabled selected>Choose a time...</option>
+                <option>8:00 AM</option>
+                <option>9:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Hair Type -->
+          <div class="flex flex-col gap-2">
+            <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Your Hair Type</label>
+            <div class="flex flex-wrap gap-2" id="hair-type-group">
+              <button type="button" onclick="selectHairType(this)" data-hair="Natural Hair"
+                class="hair-type-btn font-body text-[9px] tracking-widest uppercase px-4 py-2 border border-ink/10 text-ink/35 hover:border-plum hover:text-plum transition-all duration-300">
+                Natural
+              </button>
+              <button type="button" onclick="selectHairType(this)" data-hair="Relaxed Hair"
+                class="hair-type-btn font-body text-[9px] tracking-widest uppercase px-4 py-2 border border-ink/10 text-ink/35 hover:border-plum hover:text-plum transition-all duration-300">
+                Relaxed
+              </button>
+              <button type="button" onclick="selectHairType(this)" data-hair="Color Treated"
+                class="hair-type-btn font-body text-[9px] tracking-widests uppercase px-4 py-2 border border-ink/10 text-ink/35 hover:border-plum hover:text-plum transition-all duration-300">
+                Color Treated
+              </button>
+              <button type="button" onclick="selectHairType(this)" data-hair="Damaged Hair"
+                class="hair-type-btn font-body text-[9px] tracking-widests uppercase px-4 py-2 border border-ink/10 text-ink/35 hover:border-plum hover:text-plum transition-all duration-300">
+                Damaged
+              </button>
+              <button type="button" onclick="selectHairType(this)" data-hair="Fine Hair"
+                class="hair-type-btn font-body text-[9px] tracking-widests uppercase px-4 py-2 border border-ink/10 text-ink/35 hover:border-plum hover:text-plum transition-all duration-300">
+                Fine
+              </button>
+            </div>
+            <input type="hidden" id="b-hair-type" value=""/>
+          </div>
+
+          <!-- Wig/Hair Provided -->
+          <div class="flex flex-col gap-2">
+            <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Will You Provide Your Own Wig?</label>
+            <div class="flex gap-3">
+              <button type="button" onclick="selectWigOption(this)" data-wig="Yes — I have my own wig"
+                class="wig-opt-btn font-body text-[9px] tracking-widest uppercase px-5 py-2.5 border border-ink/10 text-ink/35 hover:border-plum hover:text-plum transition-all duration-300">
+                Yes, I Have One
+              </button>
+              <button type="button" onclick="selectWigOption(this)" data-wig="No — I need to purchase from MO luxury Hairs"
+                class="wig-opt-btn font-body text-[9px] tracking-widest uppercase px-5 py-2.5 border border-ink/10 text-ink/35 hover:border-plum hover:text-plum transition-all duration-300">
+                No, I Need One
+              </button>
+            </div>
+            <input type="hidden" id="b-wig-option" value=""/>
+          </div>
+
+          <!-- Notes -->
+          <div class="flex flex-col gap-2">
+            <label class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30">Additional Notes</label>
+            <textarea id="b-notes" rows="3" placeholder="Style reference, allergies, special requests..."
+              class="font-body text-sm px-4 py-3 bg-mist border border-ink/8 text-ink placeholder-ink/20 focus:outline-none transition-colors duration-300 resize-none"></textarea>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit"
+            class="w-full font-body text-[10px] tracking-[0.3em] uppercase py-4 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-lg shadow-plum/20 mt-2">
+            <span id="booking-btn-text">Confirm Booking 👑</span>
+          </button>
+
+          <p class="font-body text-[9px] text-ink/20 text-center tracking-wide">
+            We'll confirm your appointment via WhatsApp within 1 hour
+          </p>
+
+        </form>
+
+        <!-- Success State -->
+        <div id="booking-success" class="hidden flex-col items-center text-center gap-6 py-14">
+          <div class="w-20 h-20 rounded-full bg-plumLt flex items-center justify-center pulse-ring">
+            <i class="fas fa-crown text-champ text-2xl"></i>
+          </div>
+          <div>
+            <h3 class="font-headline text-4xl text-ink">Booking Received! 👑</h3>
+            <p class="font-accent italic text-lg text-ink/40 mt-2">
+              Your appointment has been submitted successfully.
+            </p>
+            <p class="font-body text-xs text-ink/25 mt-1 tracking-wide">
+              We'll confirm via WhatsApp within 1 hour. Thank you for choosing MO luxury Hairs!
+            </p>
+          </div>
+          <button onclick="resetBooking()"
+            class="font-body text-[10px] tracking-[0.3em] uppercase px-8 py-3 border border-plum text-plum hover:bg-plum hover:text-pearl transition-all duration-300">
+            Book Another Session
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-0 left-0 champ-line"></div>
+</section>
+
+
+<!-- ========== ABOUT SECTION ========== -->
+<section id="about" class="relative py-24 md:py-36 bg-blush overflow-hidden">
+
+  <div class="absolute top-0 left-0 champ-line"></div>
+
+  <!-- Decorative shapes -->
+  <div class="absolute top-0 right-0 w-80 h-80 rounded-full bg-pearl/80 -translate-y-1/2 translate-x-1/2"></div>
+  <div class="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-champLt/50 translate-y-1/2 -translate-x-1/2"></div>
+
+  <!-- Big bg text -->
+  <div class="absolute top-1/2 -translate-y-1/2 left-0 font-headline text-[150px] md:text-[220px] text-plum/[0.03] select-none pointer-events-none leading-none tracking-widest italic">
+    LUXURY
+  </div>
+
+  <!-- Dot pattern -->
+  <div class="absolute inset-0 opacity-[0.02]"
+    style="background-image: radial-gradient(#4A1942 1px, transparent 1px);
+           background-size: 28px 28px;">
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10">
+
+    <!-- Brand Story -->
+    <div class="grid md:grid-cols-2 gap-16 items-center mb-24">
+
+      <!-- Left: Image -->
+      <div class="relative flex justify-center">
+
+        <!-- Back frame -->
+        <div class="absolute top-6 left-6 w-full max-w-sm h-full bg-champLt/40 border border-champ/15"></div>
+
+        <!-- Main image -->
+        <div class="relative w-full max-w-sm h-[460px] overflow-hidden shadow-2xl shadow-plum/15 border-2 border-white z-10">
+          <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=600&q=80"
+            alt="MO luxury Hairs Studio"
+            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/50 via-transparent to-transparent"></div>
+
+          <!-- Label -->
+          <div class="absolute bottom-6 left-6 z-10">
+            <p class="font-body text-[9px] tracking-[0.4em] uppercase text-champ/80">Est.</p>
+            <p class="font-headline text-3xl text-pearl">2019</p>
+          </div>
+        </div>
+
+        <!-- Floating stats -->
+        <div class="absolute -right-4 top-10 bg-pearl border border-plum/8 px-5 py-4 z-20 shadow-xl shadow-plum/10 float-anim">
+          <p class="font-body text-[9px] tracking-widest uppercase text-champ">Happy Clients</p>
+          <p class="font-headline text-2xl text-plum mt-1">300+</p>
+        </div>
+
+        <div class="absolute -left-4 bottom-16 bg-plum px-5 py-4 z-20 shadow-xl">
+          <p class="font-body text-[9px] tracking-widest uppercase text-pearl/50">Experience</p>
+          <p class="font-headline text-2xl text-champ mt-1">5+ Years</p>
+        </div>
+
+      </div>
+
+      <!-- Right: Story -->
+      <div class="flex flex-col gap-7">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-px bg-champ"></div>
+          <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">Our Story</span>
+        </div>
+
+        <h2 class="font-headline text-4xl md:text-5xl text-ink leading-tight">
+          About <span class="italic text-plum">MO luxury Hairs</span>
+        </h2>
+
+        <div class="w-12 h-px bg-champ/40"></div>
+
+        <p class="font-body text-sm text-ink/50 leading-relaxed">
+          MO luxury Hairs was founded on one simple belief — every woman deserves
+          to wear her crown with confidence. We specialize in premium wig
+          installations, frontal sew-ins, and bespoke hair styling services
+          that transform how you look and feel.
+        </p>
+
+        <p class="font-body text-sm text-ink/50 leading-relaxed">
+          With over 5 years of experience and 300+ satisfied clients across
+          Nigeria, we have built a reputation for excellence, authenticity
+          and a luxury experience that keeps our clients coming back again
+          and again.
+        </p>
+
+        <p class="font-accent italic text-lg text-plum/60 border-l-2 border-champ/30 pl-5">
+          "Your hair is your crown — we make sure it fits perfectly."
+        </p>
+
+        <!-- Values -->
+        <div class="grid grid-cols-2 gap-4 mt-2">
+          <div class="flex items-start gap-3 p-4 bg-white border border-plum/8 shadow-sm hover:shadow-md hover:shadow-plum/8 transition-all duration-300">
+            <i class="fas fa-crown text-champ text-sm mt-0.5"></i>
+            <div>
+              <p class="font-body text-xs text-ink/70 font-medium">Premium Quality</p>
+              <p class="font-body text-[10px] text-ink/35 mt-0.5">100% human hair only</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white border border-plum/8 shadow-sm hover:shadow-md hover:shadow-plum/8 transition-all duration-300">
+            <i class="fas fa-heart text-champ text-sm mt-0.5"></i>
+            <div>
+              <p class="font-body text-xs text-ink/70 font-medium">Client First</p>
+              <p class="font-body text-[10px] text-ink/35 mt-0.5">Always personalized</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white border border-plum/8 shadow-sm hover:shadow-md hover:shadow-plum/8 transition-all duration-300">
+            <i class="fas fa-magic text-champ text-sm mt-0.5"></i>
+            <div>
+              <p class="font-body text-xs text-ink/70 font-medium">Expert Styling</p>
+              <p class="font-body text-[10px] text-ink/35 mt-0.5">5+ years experience</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 p-4 bg-white border border-plum/8 shadow-sm hover:shadow-md hover:shadow-plum/8 transition-all duration-300">
+            <i class="fas fa-award text-champ text-sm mt-0.5"></i>
+            <div>
+              <p class="font-body text-xs text-ink/70 font-medium">Trusted Brand</p>
+              <p class="font-body text-[10px] text-ink/35 mt-0.5">5★ rated always</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#booking"
+          class="mt-2 inline-flex items-center gap-3 font-body text-[10px] tracking-[0.3em] uppercase px-8 py-4 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-lg shadow-plum/20 w-fit">
+          Book a Session <i class="fas fa-crown text-champ text-xs"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Stats Strip -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-px bg-plum/10 mb-24">
+      <div class="bg-blush flex flex-col items-center text-center py-10 px-6 hover:bg-pearl transition-all duration-300 group">
+        <p class="font-headline text-5xl text-plum group-hover:champ-shimmer transition-all duration-300">300+</p>
+        <p class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30 mt-2">Happy Clients</p>
+      </div>
+      <div class="bg-blush flex flex-col items-center text-center py-10 px-6 hover:bg-pearl transition-all duration-300 group">
+        <p class="font-headline text-5xl text-plum group-hover:champ-shimmer transition-all duration-300">50+</p>
+        <p class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30 mt-2">Wig Styles</p>
+      </div>
+      <div class="bg-blush flex flex-col items-center text-center py-10 px-6 hover:bg-pearl transition-all duration-300 group">
+        <p class="font-headline text-5xl text-plum group-hover:champ-shimmer transition-all duration-300">5★</p>
+        <p class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30 mt-2">Average Rating</p>
+      </div>
+      <div class="bg-blush flex flex-col items-center text-center py-10 px-6 hover:bg-pearl transition-all duration-300 group">
+        <p class="font-headline text-5xl text-plum group-hover:champ-shimmer transition-all duration-300">5+</p>
+        <p class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30 mt-2">Years Active</p>
+      </div>
+    </div>
+
+    <!-- Meet The Stylist -->
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+
+      <!-- Left: Text -->
+      <div class="flex flex-col gap-7">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-px bg-champ"></div>
+          <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">The Artist Behind The Brand</span>
+        </div>
+
+        <h2 class="font-headline text-4xl md:text-5xl text-ink leading-tight">
+          Meet Your <span class="italic text-plum">Stylist</span>
+        </h2>
+
+        <div class="w-12 h-px bg-champ/40"></div>
+
+        <!--
+          =============================================
+          👇 REPLACE WITH STYLIST'S REAL WRITE UP
+          =============================================
+        -->
+        <p class="font-body text-sm text-ink/50 leading-relaxed">
+          The creative force behind MO luxury Hairs is a passionate hair artist
+          with over 5 years of professional experience in wig installations,
+          frontal sew-ins and luxury hair styling. With a deep love for beauty
+          and a commitment to making every client feel like royalty, she has
+          built MO luxury Hairs into one of Nigeria's most trusted hair brands.
+        </p>
+
+        <p class="font-body text-sm text-ink/50 leading-relaxed">
+          Trained in advanced lace techniques and hair restoration, she brings
+          artistry, precision and warmth to every appointment. Her clients
+          don't just leave looking beautiful — they leave feeling transformed.
+        </p>
+
+        <!-- Quote -->
+        <p class="font-accent italic text-lg text-plum/60 border-l-2 border-champ/30 pl-5">
+          "I don't just style hair — I restore confidence, one crown at a time."
+        </p>
+
+        <!-- Stylist Stats -->
+        <div class="grid grid-cols-3 gap-4 mt-2">
+          <div class="text-center p-4 bg-white border border-plum/8 shadow-sm">
+            <p class="font-headline text-2xl text-plum">5+</p>
+            <p class="font-body text-[9px] tracking-widest uppercase text-ink/30 mt-1">Yrs Active</p>
+          </div>
+          <div class="text-center p-4 bg-white border border-plum/8 shadow-sm">
+            <p class="font-headline text-2xl text-plum">300+</p>
+            <p class="font-body text-[9px] tracking-widest uppercase text-ink/30 mt-1">Clients</p>
+          </div>
+          <div class="text-center p-4 bg-white border border-plum/8 shadow-sm">
+            <p class="font-headline text-2xl text-plum">5★</p>
+            <p class="font-body text-[9px] tracking-widests uppercase text-ink/30 mt-1">Rated</p>
+          </div>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap gap-3 mt-2">
+          <a href="https://wa.me/2347076229524" target="_blank"
+            class="flex items-center gap-2 font-body text-[10px] tracking-widest uppercase px-6 py-3 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-lg shadow-plum/20">
+            <i class="fab fa-whatsapp"></i> Chat With Us
+          </a>
+          <a href="https://instagram.com/luxuryhairs" target="_blank"
+            class="flex items-center gap-2 font-body text-[10px] tracking-widest uppercase px-6 py-3 border border-pink-300/50 text-pink-500 hover:bg-pink-50 transition-all duration-300">
+            <i class="fab fa-instagram"></i> Follow on IG
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Stylist Image -->
+      <div class="relative flex justify-center">
+
+        <!-- Back frame -->
+        <div class="absolute top-6 right-6 w-full max-w-sm h-full bg-plumLt/50 border border-plum/10"></div>
+
+        <!-- Image -->
+        <div class="relative w-full max-w-sm h-[480px] overflow-hidden shadow-2xl shadow-plum/15 border-2 border-white z-10">
+
+          <!--
+            =============================================
+            👇 REPLACE SRC WITH STYLIST'S REAL PHOTO
+            =============================================
+          -->
+          <img
+            id="stylist-image"
+            src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80"
+            alt="MO luxury Hairs Stylist"
+            class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-plum/40 via-transparent to-transparent"></div>
+
+          <!-- Label -->
+          <div class="absolute bottom-6 left-6 z-10">
+            <p class="font-body text-[9px] tracking-[0.4em] uppercase text-champ/80">Lead Stylist</p>
+            <p class="font-headline text-2xl text-pearl mt-1">MO luxury Hairs</p>
+          </div>
+        </div>
+
+        <!-- Floating verified badge -->
+        <div class="absolute -left-4 top-14 bg-pearl border border-plum/8 px-5 py-4 z-20 shadow-xl shadow-plum/10 float-anim">
+          <div class="flex items-center gap-2">
+            <i class="fas fa-check-circle text-champ text-sm"></i>
+            <div>
+              <p class="font-body text-[9px] tracking-widest uppercase text-champ">Certified</p>
+              <p class="font-body text-xs text-ink/50 mt-0.5">Hair Artist</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating crown badge -->
+        <div class="absolute -right-4 bottom-20 bg-plum px-5 py-4 z-20 shadow-xl">
+          <p class="font-body text-[9px] tracking-widests uppercase text-pearl/50">Since</p>
+          <p class="font-headline text-2xl text-champ mt-1">2019 👑</p>
+        </div>
+
+        <!-- Decorative ring -->
+        <div class="absolute -bottom-6 -right-6 w-24 h-24 rounded-full border-2 border-dashed border-plum/10 hidden md:block"></div>
+
+      </div>
+    </div>
+
+    <!-- Mission Strip -->
+    <div class="mt-20 bg-plum p-10 md:p-14 relative overflow-hidden">
+      <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-champ via-pearl to-champ"></div>
+      <div class="absolute -right-10 -bottom-10 w-48 h-48 rounded-full bg-pearl/5"></div>
+      <div class="absolute -left-6 -top-6 w-32 h-32 rounded-full bg-champ/5"></div>
+
+      <div class="grid md:grid-cols-3 gap-8 items-center relative z-10">
+        <div class="md:col-span-2 flex flex-col gap-4">
+          <span class="font-body text-[9px] tracking-[0.5em] uppercase text-champ/60">Our Mission</span>
+          <h3 class="font-headline text-3xl md:text-4xl text-pearl leading-tight">
+            To Make Every Woman Feel <br/>
+            <span class="italic text-champ">Like Royalty</span>
+          </h3>
+          <p class="font-body text-sm text-pearl/40 leading-relaxed max-w-xl">
+            We believe beauty is not a privilege — it's a right. At MO luxury Hairs,
+            we pour our passion, skill and love into every strand, every install
+            and every client we serve.
+          </p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <a href="#booking"
+            class="font-body text-[10px] tracking-[0.3em] uppercase px-6 py-4 bg-champ text-plum hover:bg-pearl hover:text-plum transition-all duration-300 text-center shadow-lg">
+            Book a Session 👑
+          </a>
+          <a href="#collections"
+            class="font-body text-[10px] tracking-[0.3em] uppercase px-6 py-4 border border-pearl/20 text-pearl hover:bg-pearl/10 transition-all duration-300 text-center">
+            Shop Wigs
+          </a>
+          <a href="https://wa.me/2347076229524" target="_blank"
+            class="font-body text-[10px] tracking-[0.3em] uppercase px-6 py-4 border border-[#25D366]/20 text-[#25D366] hover:bg-[#25D366]/10 transition-all duration-300 text-center flex items-center justify-center gap-2">
+            <i class="fab fa-whatsapp"></i> WhatsApp Us
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="absolute bottom-0 left-0 champ-line"></div>
+</section>
+<!-- ========== TESTIMONIALS SECTION ========== -->
+<section id="testimonials" class="relative py-24 md:py-36 bg-pearl overflow-hidden">
+
+  <div class="absolute top-0 left-0 champ-line"></div>
+
+  <!-- Decorative shapes -->
+  <div class="absolute top-0 right-0 w-72 h-72 rounded-full bg-blush/50 -translate-y-1/2 translate-x-1/2"></div>
+  <div class="absolute bottom-0 left-0 w-56 h-56 rounded-full bg-champLt/40 translate-y-1/2 -translate-x-1/2"></div>
+
+  <!-- Big bg text -->
+  <div class="absolute bottom-0 left-1/2 -translate-x-1/2 font-headline text-[100px] md:text-[180px] text-plum/[0.03] whitespace-nowrap select-none pointer-events-none leading-none tracking-widest italic">
+    REVIEWS
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10">
+
+    <!-- Header -->
+    <div class="flex flex-col items-center text-center gap-5 mb-14">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-px bg-champ"></div>
+        <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">Client Stories</span>
+        <div class="w-8 h-px bg-champ"></div>
+      </div>
+      <h2 class="font-headline text-4xl md:text-6xl text-ink leading-tight">
+        What Our <span class="italic text-plum">Clients Say</span>
+      </h2>
+
+      <!-- Rating summary -->
+      <div class="flex flex-wrap items-center justify-center gap-6 mt-4 px-8 py-5 bg-plumLt/40 border border-plum/8">
+        <div class="flex flex-col items-center">
+          <span class="font-headline text-5xl text-plum">5.0</span>
+          <div class="flex gap-1 mt-1">
+            <i class="fas fa-star text-champ text-sm"></i>
+            <i class="fas fa-star text-champ text-sm"></i>
+            <i class="fas fa-star text-champ text-sm"></i>
+            <i class="fas fa-star text-champ text-sm"></i>
+            <i class="fas fa-star text-champ text-sm"></i>
+          </div>
+          <span class="font-body text-[9px] tracking-widest uppercase text-ink/30 mt-1">Overall</span>
+        </div>
+        <div class="w-px h-12 bg-plum/10 hidden sm:block"></div>
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-3">
+            <span class="font-body text-[10px] text-ink/30 w-3">5</span>
+            <div class="w-28 h-1.5 bg-plum/10 overflow-hidden">
+              <div class="h-full bg-plum" style="width:94%"></div>
+            </div>
+            <span class="font-body text-[10px] text-ink/30">94%</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="font-body text-[10px] text-ink/30 w-3">4</span>
+            <div class="w-28 h-1.5 bg-plum/10 overflow-hidden">
+              <div class="h-full bg-champ" style="width:5%"></div>
+            </div>
+            <span class="font-body text-[10px] text-ink/30">5%</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="font-body text-[10px] text-ink/30 w-3">3</span>
+            <div class="w-28 h-1.5 bg-plum/10 overflow-hidden">
+              <div class="h-full bg-mauve" style="width:1%"></div>
+            </div>
+            <span class="font-body text-[10px] text-ink/30">1%</span>
+          </div>
+        </div>
+        <div class="w-px h-12 bg-plum/10 hidden sm:block"></div>
+        <div class="flex flex-col items-center">
+          <span class="font-headline text-3xl text-ink">300+</span>
+          <span class="font-body text-[9px] tracking-widest uppercase text-ink/30 mt-1">Reviews</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider -->
+    <div class="relative overflow-hidden">
+      <div class="flex transition-transform duration-700 ease-in-out" id="tslides-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="min-w-full grid grid-cols-1 md:grid-cols-3 gap-5">
+
+          <!-- Card 1 -->
+          <div class="relative bg-white border border-plum/8 p-7 hover:shadow-lg hover:shadow-plum/8 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-plum/8 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-ink/45 leading-relaxed mb-5 italic">
+              "My frontal install was absolutely flawless! The hairline looked so natural everyone thought it was my real hair. MO luxury Hairs is the best in Lagos!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-plum/6">
+              <div class="w-10 h-10 rounded-full bg-plumLt flex items-center justify-center">
+                <span class="font-headline text-plum text-lg">A</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-ink/70 font-medium">Adaeze Okafor</p>
+                <p class="font-body text-[10px] text-ink/30">Lagos, Nigeria</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-plumLt px-2 py-1">Frontal</span>
+            </div>
+          </div>
+
+          <!-- Card 2 Featured -->
+          <div class="relative bg-plum border border-plum p-7 hover:shadow-xl hover:shadow-plum/30 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-champ via-pearl to-champ"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-pearl/10 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-pearl/70 leading-relaxed mb-5 italic">
+              "I ordered a bone straight wig and got it delivered the next day. The quality is outstanding — silky, thick and so natural. Will definitely order again and again!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-pearl/10">
+              <div class="w-10 h-10 rounded-full bg-champ/20 flex items-center justify-center">
+                <span class="font-headline text-champ text-lg">C</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-pearl font-medium">Chisom Eze</p>
+                <p class="font-body text-[10px] text-pearl/30">Abuja, Nigeria</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-champ px-2 py-1">Wigs</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="relative bg-white border border-plum/8 p-7 hover:shadow-lg hover:shadow-plum/8 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-plum/8 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-ink/45 leading-relaxed mb-5 italic">
+              "The deep conditioning treatment gave my hair so much life. It's so soft and shiny now. The stylist was so professional and gentle. I'm a client for life!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-plum/6">
+              <div class="w-10 h-10 rounded-full bg-plumLt flex items-center justify-center">
+                <span class="font-headline text-plum text-lg">N</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-ink/70 font-medium">Ngozi Adeleke</p>
+                <p class="font-body text-[10px] text-ink/30">Port Harcourt</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-plumLt px-2 py-1">Treatment</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="min-w-full grid grid-cols-1 md:grid-cols-3 gap-5">
+
+          <!-- Card 4 -->
+          <div class="relative bg-white border border-plum/8 p-7 hover:shadow-lg hover:shadow-plum/8 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-plum/8 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-ink/45 leading-relaxed mb-5 italic">
+              "I got my burgundy colored wig and I am obsessed! The color is so rich and vibrant. Everyone keeps stopping me to ask where I got my hair from!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-plum/6">
+              <div class="w-10 h-10 rounded-full bg-plumLt flex items-center justify-center">
+                <span class="font-headline text-plum text-lg">F</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-ink/70 font-medium">Fatima Bello</p>
+                <p class="font-body text-[10px] text-ink/30">Kano, Nigeria</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-plumLt px-2 py-1">Colored</span>
+            </div>
+          </div>
+
+          <!-- Card 5 Featured -->
+          <div class="relative bg-plum border border-plum p-7 hover:shadow-xl hover:shadow-plum/30 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-champ via-pearl to-champ"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-pearl/10 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-pearl/70 leading-relaxed mb-5 italic">
+              "I've booked 4 sessions — wig install, frontal, styling and treatment. Every single time the result is PERFECT. MO luxury Hairs is worth every penny and more!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-pearl/10">
+              <div class="w-10 h-10 rounded-full bg-champ/20 flex items-center justify-center">
+                <span class="font-headline text-champ text-lg">T</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-pearl font-medium">Temi Lawson</p>
+                <p class="font-body text-[10px] text-pearl/30">Ibadan, Nigeria</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-champ px-2 py-1">Multiple</span>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="relative bg-white border border-plum/8 p-7 hover:shadow-lg hover:shadow-plum/8 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-plum/8 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-ink/45 leading-relaxed mb-5 italic">
+              "The body wave wig is absolutely stunning. The hair is so full and bouncy. Fast delivery and perfectly packaged. MO luxury Hairs never disappoints!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-plum/6">
+              <div class="w-10 h-10 rounded-full bg-plumLt flex items-center justify-center">
+                <span class="font-headline text-plum text-lg">B</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-ink/70 font-medium">Blessing Obi</p>
+                <p class="font-body text-[10px] text-ink/30">Enugu, Nigeria</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-plumLt px-2 py-1">Wavy</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="min-w-full grid grid-cols-1 md:grid-cols-3 gap-5">
+
+          <!-- Card 7 -->
+          <div class="relative bg-white border border-plum/8 p-7 hover:shadow-lg hover:shadow-plum/8 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-plum/8 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-ink/45 leading-relaxed mb-5 italic">
+              "My closure install is so perfect I keep forgetting it's not my real hair. The blend is seamless and the hold is incredible. Best hair experience ever!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-plum/6">
+              <div class="w-10 h-10 rounded-full bg-plumLt flex items-center justify-center">
+                <span class="font-headline text-plum text-lg">P</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-ink/70 font-medium">Peace Nwosu</p>
+                <p class="font-body text-[10px] text-ink/30">Delta, Nigeria</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-plumLt px-2 py-1">Closure</span>
+            </div>
+          </div>
+
+          <!-- Card 8 Featured -->
+          <div class="relative bg-plum border border-plum p-7 hover:shadow-xl hover:shadow-plum/30 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-champ via-pearl to-champ"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-pearl/10 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-pearl/70 leading-relaxed mb-5 italic">
+              "Got the kinky curly wig for my sister's birthday and she cried happy tears! The curls are so defined and the hair is so soft. MO luxury Hairs is a blessing!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-pearl/10">
+              <div class="w-10 h-10 rounded-full bg-champ/20 flex items-center justify-center">
+                <span class="font-headline text-champ text-lg">O</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-pearl font-medium">Obiageli Eze</p>
+                <p class="font-body text-[10px] text-pearl/30">Anambra, Nigeria</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-champ px-2 py-1">Curly</span>
+            </div>
+          </div>
+
+          <!-- Card 9 -->
+          <div class="relative bg-white border border-plum/8 p-7 hover:shadow-lg hover:shadow-plum/8 transition-all duration-500 group">
+            <div class="absolute top-0 left-0 w-0 h-0.5 bg-gradient-to-r from-plum to-champ group-hover:w-full transition-all duration-500"></div>
+            <div class="absolute top-4 right-5 font-headline text-6xl text-plum/8 leading-none">"</div>
+            <div class="flex gap-1 mb-4">
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+              <i class="fas fa-star text-champ text-xs"></i>
+            </div>
+            <p class="font-body text-sm text-ink/45 leading-relaxed mb-5 italic">
+              "The blonde highlight wig is everything I dreamed of and more. The color is so vibrant and the hair quality is exceptional. I feel like a whole celebrity!"
+            </p>
+            <div class="flex items-center gap-3 pt-4 border-t border-plum/6">
+              <div class="w-10 h-10 rounded-full bg-plumLt flex items-center justify-center">
+                <span class="font-headline text-plum text-lg">S</span>
+              </div>
+              <div>
+                <p class="font-body text-sm text-ink/70 font-medium">Sandra Oladele</p>
+                <p class="font-body text-[10px] text-ink/30">Lagos, Nigeria</p>
+              </div>
+              <span class="ml-auto font-body text-[9px] tracking-widest uppercase text-plum bg-plumLt px-2 py-1">Colored</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="flex items-center justify-center gap-5 mt-10">
+        <button onclick="tPrev()"
+          class="w-11 h-11 border border-plum/20 text-plum hover:bg-plum hover:text-pearl transition-all duration-300 flex items-center justify-center">
+          <i class="fas fa-arrow-left text-sm"></i>
+        </button>
+        <div class="flex gap-2" id="tdots">
+          <button onclick="tGoTo(0)" class="tdot w-6 h-1.5 bg-plum transition-all duration-300"></button>
+          <button onclick="tGoTo(1)" class="tdot w-3 h-1.5 bg-plum/20 transition-all duration-300"></button>
+          <button onclick="tGoTo(2)" class="tdot w-3 h-1.5 bg-plum/20 transition-all duration-300"></button>
+        </div>
+        <button onclick="tNext()"
+          class="w-11 h-11 border border-plum/20 text-plum hover:bg-plum hover:text-pearl transition-all duration-300 flex items-center justify-center">
+          <i class="fas fa-arrow-right text-sm"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="mt-16 flex flex-col items-center gap-4 text-center">
+      <p class="font-accent italic text-lg text-ink/30">Join 300+ happy clients across Nigeria</p>
+      <a href="#booking"
+        class="font-body text-[10px] tracking-[0.3em] uppercase px-10 py-4 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-lg shadow-plum/20">
+        Book Your Session 👑
+      </a>
+    </div>
+
+  </div>
+
+  <div class="absolute bottom-0 left-0 champ-line"></div>
+</section>
+
+
+<!-- ========== GALLERY SECTION ========== -->
+<section id="gallery" class="relative py-24 md:py-36 bg-blush overflow-hidden">
+
+  <div class="absolute top-0 left-0 champ-line"></div>
+  <div class="absolute top-0 right-0 w-72 h-72 rounded-full bg-pearl/80 -translate-y-1/2 translate-x-1/2"></div>
+
+  <!-- Big bg text -->
+  <div class="absolute top-10 right-0 font-headline text-[120px] md:text-[180px] text-plum/[0.04] whitespace-nowrap select-none pointer-events-none leading-none tracking-widest italic">
+    GALLERY
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10">
+
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
+      <div class="flex flex-col gap-5">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-px bg-champ"></div>
+          <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">Visual Stories</span>
+        </div>
+        <h2 class="font-headline text-4xl md:text-6xl text-ink leading-tight">
+          Our <span class="italic text-plum">Gallery</span>
+        </h2>
+        <p class="font-accent italic text-base text-ink/40 max-w-sm leading-relaxed">
+          Real installs. Real clients. Real transformations.
+        </p>
+      </div>
+
+      <!-- Filter -->
+      <div class="flex flex-wrap gap-2">
+        <button onclick="filterGallery('all')" data-gf="all"
+          class="gfilter font-body text-[10px] tracking-widest uppercase px-5 py-2 bg-plum text-pearl border border-plum transition-all duration-300">All</button>
+        <button onclick="filterGallery('wigs')" data-gf="wigs"
+          class="gfilter font-body text-[10px] tracking-widest uppercase px-5 py-2 border border-ink/15 text-ink/40 hover:border-plum hover:text-plum transition-all duration-300">Wigs</button>
+        <button onclick="filterGallery('frontal')" data-gf="frontal"
+          class="gfilter font-body text-[10px] tracking-widest uppercase px-5 py-2 border border-ink/15 text-ink/40 hover:border-plum hover:text-plum transition-all duration-300">Frontals</button>
+        <button onclick="filterGallery('styling')" data-gf="styling"
+          class="gfilter font-body text-[10px] tracking-widest uppercase px-5 py-2 border border-ink/15 text-ink/40 hover:border-plum hover:text-plum transition-all duration-300">Styling</button>
+      </div>
+    </div>
+
+    <!-- Masonry Grid -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-auto" id="gallery-grid">
+
+      <!-- Item 1 Tall -->
+      <div class="gal-item group relative overflow-hidden row-span-2 cursor-pointer" data-gcat="wigs" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80"
+          class="w-full h-full object-cover min-h-[300px] group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Wigs</span>
+          <p class="font-headline text-lg text-pearl mt-1">Bone Straight</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="gal-item group relative overflow-hidden cursor-pointer" data-gcat="frontal" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=400&q=80"
+          class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Frontal</span>
+          <p class="font-headline text-lg text-pearl mt-1">HD Lace</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="gal-item group relative overflow-hidden cursor-pointer" data-gcat="styling" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&q=80"
+          class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Styling</span>
+          <p class="font-headline text-lg text-pearl mt-1">Deep Wave</p>
+        </div>
+      </div>
+
+      <!-- Item 4 Tall -->
+      <div class="gal-item group relative overflow-hidden row-span-2 cursor-pointer" data-gcat="wigs" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80"
+          class="w-full h-full object-cover min-h-[300px] group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Wigs</span>
+          <p class="font-headline text-lg text-pearl mt-1">Burgundy</p>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="gal-item group relative overflow-hidden cursor-pointer" data-gcat="frontal" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=400&q=80"
+          class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Frontal</span>
+          <p class="font-headline text-lg text-pearl mt-1">Silky Install</p>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="gal-item group relative overflow-hidden cursor-pointer" data-gcat="styling" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1592621385612-4d7129426394?w=400&q=80"
+          class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Styling</span>
+          <p class="font-headline text-lg text-pearl mt-1">Loose Wave</p>
+        </div>
+      </div>
+
+      <!-- Item 7 Wide -->
+      <div class="gal-item group relative overflow-hidden col-span-2 cursor-pointer" data-gcat="wigs" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=800&q=80"
+          class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Wigs</span>
+          <p class="font-headline text-2xl text-pearl mt-1">Kinky Curly Collection</p>
+        </div>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="gal-item group relative overflow-hidden cursor-pointer" data-gcat="frontal" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80"
+          class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Frontal</span>
+          <p class="font-headline text-lg text-pearl mt-1">Glueless Install</p>
+        </div>
+      </div>
+
+      <!-- Item 9 -->
+      <div class="gal-item group relative overflow-hidden cursor-pointer" data-gcat="styling" onclick="openGallery(this)">
+        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=400&q=80"
+          class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700"/>
+        <div class="absolute inset-0 bg-plum/0 group-hover:bg-plum/40 transition-all duration-500"></div>
+        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <div class="w-12 h-12 rounded-full bg-pearl flex items-center justify-center shadow-lg">
+            <i class="fas fa-expand text-plum text-sm"></i>
+          </div>
+        </div>
+        <div class="absolute bottom-4 left-4 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="font-body text-[9px] tracking-widest uppercase text-pearl bg-plum px-2 py-1">Styling</span>
+          <p class="font-headline text-lg text-pearl mt-1">Color Treatment</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="mt-14 flex flex-col items-center gap-4 text-center">
+      <p class="font-accent italic text-lg text-ink/30">Want results like these? Book your session today.</p>
+      <a href="#booking"
+        class="font-body text-[10px] tracking-[0.3em] uppercase px-10 py-4 bg-plum text-pearl hover:bg-plumDk transition-all duration-300 shadow-lg shadow-plum/20">
+        Book a Session 👑
+      </a>
+    </div>
+
+  </div>
+
+  <div class="absolute bottom-0 left-0 champ-line"></div>
+</section>
+
+<!-- Gallery Lightbox -->
+<div id="gal-lightbox" class="fixed inset-0 z-[999] bg-ink/80 backdrop-blur-sm flex items-center justify-center hidden px-4"
+  onclick="closeGallery(event)">
+  <div class="relative max-w-3xl w-full">
+    <button onclick="closeGallery()"
+      class="absolute -top-12 right-0 w-10 h-10 bg-plumLt text-plum flex items-center justify-center hover:bg-plum hover:text-pearl transition-all duration-300">
+      <i class="fas fa-times text-sm"></i>
+    </button>
+    <img id="gal-img" src="" alt="" class="w-full max-h-[78vh] object-contain shadow-2xl border-2 border-white"/>
+    <div class="flex items-center justify-between mt-4">
+      <p id="gal-caption" class="font-headline text-xl text-pearl"></p>
+      <a href="#booking"
+        class="font-body text-[10px] tracking-widest uppercase px-6 py-2.5 bg-plum text-pearl hover:bg-plumDk transition-all duration-300">
+        Book This Style
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<!-- ========== CONTACT SECTION ========== -->
+<section id="contact" class="relative py-24 bg-pearl overflow-hidden">
+  <div class="absolute top-0 left-0 champ-line"></div>
+  <div class="absolute top-0 right-0 w-64 h-64 rounded-full bg-blush/40 -translate-y-1/2 translate-x-1/2"></div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10">
+
+    <!-- Header -->
+    <div class="flex flex-col items-center text-center gap-5 mb-16">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-px bg-champ"></div>
+        <span class="font-body text-[10px] tracking-[0.5em] uppercase text-champ">Get In Touch</span>
+        <div class="w-8 h-px bg-champ"></div>
+      </div>
+      <h2 class="font-headline text-4xl md:text-6xl text-ink leading-tight">
+        Contact <span class="italic text-plum">Us</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/2347076229524" target="_blank"
+        class="group relative flex flex-col items-center text-center gap-5 p-8 bg-white border border-plum/8 hover:shadow-xl hover:shadow-plum/10 hover:-translate-y-1 transition-all duration-500">
+        <div class="absolute top-0 left-0 w-0 h-0.5 bg-[#25D366] group-hover:w-full transition-all duration-500"></div>
+        <div class="w-14 h-14 rounded-full bg-[#25D366]/10 flex items-center justify-center group-hover:bg-[#25D366]/20 transition-colors duration-300">
+          <i class="fab fa-whatsapp text-[#25D366] text-2xl"></i>
+        </div>
+        <div>
+          <p class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30 mb-1">WhatsApp</p>
+          <p class="font-headline text-xl text-ink">Chat With Us</p>
+          <p class="font-body text-sm text-ink/35 mt-1">07076229524</p>
+        </div>
+      </a>
+
+      <!-- Email -->
+      <a href="mailto:jakesame7@gmail.com"
+        class="group relative flex flex-col items-center text-center gap-5 p-8 bg-white border border-plum/8 hover:shadow-xl hover:shadow-plum/10 hover:-translate-y-1 transition-all duration-500">
+        <div class="absolute top-0 left-0 w-0 h-0.5 bg-plum group-hover:w-full transition-all duration-500"></div>
+        <div class="w-14 h-14 rounded-full bg-plumLt flex items-center justify-center group-hover:bg-plum/20 transition-colors duration-300">
+          <i class="fas fa-envelope text-plum text-xl"></i>
+        </div>
+        <div>
+          <p class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30 mb-1">Email</p>
+          <p class="font-headline text-xl text-ink">Send a Mail</p>
+          <p class="font-body text-sm text-ink/35 mt-1">jakesame7@gmail.com</p>
+        </div>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://instagram.com/luxuryhairs" target="_blank"
+        class="group relative flex flex-col items-center text-center gap-5 p-8 bg-white border border-plum/8 hover:shadow-xl hover:shadow-plum/10 hover:-translate-y-1 transition-all duration-500">
+        <div class="absolute top-0 left-0 w-0 h-0.5 bg-pink-500 group-hover:w-full transition-all duration-500"></div>
+        <div class="w-14 h-14 rounded-full bg-pink-50 flex items-center justify-center group-hover:bg-pink-100 transition-colors duration-300">
+          <i class="fab fa-instagram text-pink-500 text-2xl"></i>
+        </div>
+        <div>
+          <p class="font-body text-[9px] tracking-[0.4em] uppercase text-ink/30 mb-1">Instagram</p>
+          <p class="font-headline text-xl text-ink">Follow Us</p>
+          <p class="font-body text-sm text-ink/35 mt-1">@luxuryhairs</p>
+        </div>
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="absolute bottom-0 left-0 champ-line"></div>
+</section>
+
+
+<!-- ========== FOOTER ========== -->
+<footer class="relative bg-plumDk pt-20 pb-8 overflow-hidden">
+
+  <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_#D4AF6E08_0%,_transparent_60%)]"></div>
+  <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-champ/30 to-transparent"></div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10">
+
+    <!-- Top -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-14 border-b border-pearl/8">
+
+      <!-- Brand -->
+      <div class="md:col-span-2 flex flex-col gap-5">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-plumLt flex items-center justify-center">
+            <i class="fas fa-crown text-champ text-sm"></i>
+          </div>
+          <div>
+            <span class="font-headline text-2xl text-pearl tracking-wide">MO luxury Hairs</span>
+            <span class="block font-body text-[8px] tracking-[0.4em] uppercase text-champ/60 mt-0.5">Premium Hair & Styling</span>
+          </div>
+        </div>
+        <p class="font-body text-sm text-pearl/30 leading-relaxed max-w-sm">
+          Premium wigs, frontal installations & luxury hair styling. 
+          Your crown. Your glory. Your style.
+        </p>
+        <div class="flex gap-3">
+          <a href="https://instagram.com/luxuryhairs" target="_blank"
+            class="w-9 h-9 border border-pearl/10 flex items-center justify-center text-pearl/30 hover:border-pink-400 hover:text-pink-400 transition-all duration-300">
+            <i class="fab fa-instagram text-sm"></i>
+          </a>
+          <a href="https://wa.me/2347076229524" target="_blank"
+            class="w-9 h-9 border border-pearl/10 flex items-center justify-center text-pearl/30 hover:border-[#25D366] hover:text-[#25D366] transition-all duration-300">
+            <i class="fab fa-whatsapp text-sm"></i>
+          </a>
+          <a href="https://facebook.com/luxuryhairs" target="_blank"
+            class="w-9 h-9 border border-pearl/10 flex items-center justify-center text-pearl/30 hover:border-blue-400 hover:text-blue-400 transition-all duration-300">
+            <i class="fab fa-facebook text-sm"></i>
+          </a>
+          <a href="https://tiktok.com/@luxuryhairs" target="_blank"
+            class="w-9 h-9 border border-pearl/10 flex items-center justify-center text-pearl/30 hover:border-pearl hover:text-pearl transition-all duration-300">
+            <i class="fab fa-tiktok text-sm"></i>
+          </a>
+          <a href="mailto:jakesame7@gmail.com"
+            class="w-9 h-9 border border-pearl/10 flex items-center justify-center text-pearl/30 hover:border-champ hover:text-champ transition-all duration-300">
+            <i class="fas fa-envelope text-sm"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="flex flex-col gap-4">
+        <h4 class="font-body text-[9px] tracking-[0.4em] uppercase text-champ/60">Quick Links</h4>
+        <ul class="flex flex-col gap-2.5">
+          <li><a href="#home" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300">Home</a></li>
+          <li><a href="#services" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300">Services</a></li>
+          <li><a href="#collections" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300">Collections</a></li>
+          <li><a href="#booking" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300">Book Now</a></li>
+          <li><a href="#about" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300">About</a></li>
+          <li><a href="#gallery" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300">Gallery</a></li>
+          <li><a href="#contact" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services & Contact -->
+      <div class="flex flex-col gap-4">
+        <h4 class="font-body text-[9px] tracking-[0.4em] uppercase text-champ/60">Our Services</h4>
+        <ul class="flex flex-col gap-2.5 mb-4">
+          <li><a href="#booking" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300 flex items-center gap-2"><i class="fas fa-crown text-[8px] text-champ/40"></i>Wig Installation</a></li>
+          <li><a href="#booking" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300 flex items-center gap-2"><i class="fas fa-magic text-[8px] text-champ/40"></i>Frontal Install</a></li>
+          <li><a href="#booking" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300 flex items-center gap-2"><i class="fas fa-cut text-[8px] text-champ/40"></i>Wig Styling</a></li>
+          <li><a href="#booking" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300 flex items-center gap-2"><i class="fas fa-star text-[8px] text-champ/40"></i>Closure Install</a></li>
+          <li><a href="#booking" class="font-body text-sm text-pearl/30 hover:text-champ transition-colors duration-300 flex items-center gap-2"><i class="fas fa-spa text-[8px] text-champ/40"></i>Hair Treatment</a></li>
+        </ul>
+        <h4 class="font-body text-[9px] tracking-[0.4em] uppercase text-champ/60">Contact</h4>
+        <ul class="flex flex-col gap-2">
+          <li class="flex items-center gap-2 font-body text-sm text-pearl/30">
+            <i class="fab fa-whatsapp text-[#25D366]/50"></i>07076229524
+          </li>
+          <li class="flex items-center gap-2 font-body text-xs text-pearl/30 break-all">
+            <i class="fas fa-envelope text-champ/40"></i>jakesame7@gmail.com
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Newsletter -->
+    <div class="py-10 border-b border-pearl/8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="font-headline text-xl text-pearl tracking-wide">Stay Updated 👑</p>
+        <p class="font-body text-xs text-pearl/25 tracking-wide mt-1">Get new styles, offers & tips first.</p>
+      </div>
+      <div class="flex w-full md:w-auto">
+        <input type="email" placeholder="Your email address..."
+          class="font-body text-sm px-5 py-3 bg-pearl/5 border border-pearl/10 text-pearl placeholder-pearl/20 focus:outline-none focus:border-champ transition-colors duration-300 w-full md:w-64"/>
+        <button class="font-body text-[10px] tracking-widest uppercase px-6 py-3 bg-champ text-plum hover:bg-pearl hover:text-plum transition-all duration-300 whitespace-nowrap">
+          Subscribe
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="font-body text-xs text-pearl/15 tracking-wide text-center md:text-left">
+        © 2025 MO luxury Hairs. All rights reserved.
+      </p>
+      <div class="flex items-center gap-2">
+        <div class="w-1.5 h-1.5 rounded-full bg-champ animate-pulse"></div>
+        <p class="font-body text-xs text-pearl/15 tracking-wide">Currently accepting bookings 👑</p>
+      </div>
+      <div class="flex gap-5">
+        <a href="#" class="font-body text-xs text-pearl/15 hover:text-champ transition-colors duration-300">Privacy Policy</a>
+        <a href="#" class="font-body text-xs text-pearl/15 hover:text-champ transition-colors duration-300">Terms of Service</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ========== SCROLL TO TOP ========== -->
+<button id="scroll-top"
+  onclick="window.scrollTo({top:0,behavior:'smooth'})"
+  class="fixed bottom-8 right-8 z-50 w-12 h-12 bg-plum text-pearl flex items-center justify-center shadow-lg shadow-plum/30 opacity-0 translate-y-4 transition-all duration-300 hover:bg-champ hover:text-plum">
+  <i class="fas fa-arrow-up text-sm"></i>
+</button>
+
+<!-- ========== WHATSAPP FLOAT ========== -->
+<a href="https://wa.me/2347076229524" target="_blank"
+  class="fixed bottom-8 left-8 z-50 flex items-center gap-3 bg-[#25D366] text-white px-5 py-3 shadow-lg shadow-[#25D366]/30 hover:shadow-xl hover:scale-105 transition-all duration-300">
+  <i class="fab fa-whatsapp text-xl"></i>
+  <span class="font-body text-xs tracking-widest uppercase">Book Now</span>
+</a>
+
+</main>
+
+
+<!-- ========== SCRIPTS ========== -->
+<script>
+
+
+// ---- GALLERY FILTER ----
+function filterGallery(cat) {
+  document.querySelectorAll('.gal-item').forEach(item => {
+    item.style.display = (cat === 'all' || item.dataset.gcat === cat) ? 'block' : 'none';
+    if (cat === 'all' || item.dataset.gcat === cat)
+      item.style.animation = 'fadeUp 0.4s ease forwards';
+  });
+  document.querySelectorAll('.gfilter').forEach(btn => {
+    if (btn.dataset.gf === cat) {
+      btn.classList.add('bg-plum', 'text-pearl', 'border-plum');
+      btn.classList.remove('text-ink/40', 'border-ink/15');
+    } else {
+      btn.classList.remove('bg-plum', 'text-pearl', 'border-plum');
+      btn.classList.add('text-ink/40', 'border-ink/15');
+    }
+  });
+}
+
+// ---- GALLERY LIGHTBOX ----
+function openGallery(el) {
+  const img     = el.querySelector('img');
+  const caption = el.querySelector('.font-headline');
+  document.getElementById('gal-img').src = img.src;
+  document.getElementById('gal-caption').textContent = caption ? caption.textContent : '';
+  document.getElementById('gal-lightbox').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeGallery(e) {
+  if (!e || e.target === document.getElementById('gal-lightbox') || e.target.closest('button')) {
+    document.getElementById('gal-lightbox').classList.add('hidden');
+    document.body.style.overflow = '';
+  }
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    closeGallery();
+    closeModal();
+  }
+});
+// ---- TESTIMONIAL SLIDER ----
+let tCurrent = 0;
+const tTotal  = 3;
+
+function tUpdate() {
+  document.getElementById('tslides-wrapper').style.transform = `translateX(-${tCurrent * 100}%)`;
+  document.querySelectorAll('.tdot').forEach((dot, i) => {
+    if (i === tCurrent) {
+      dot.classList.add('bg-plum', 'w-6');
+      dot.classList.remove('bg-plum/20', 'w-3');
+    } else {
+      dot.classList.remove('bg-plum', 'w-6');
+      dot.classList.add('bg-plum/20', 'w-3');
+    }
+  });
+}
+function tNext() { tCurrent = (tCurrent + 1) % tTotal; tUpdate(); }
+function tPrev() { tCurrent = (tCurrent - 1 + tTotal) % tTotal; tUpdate(); }
+function tGoTo(i) { tCurrent = i; tUpdate(); }
+setInterval(tNext, 6000);
+
+// ---- HAIR TYPE SELECTOR ----
+function selectHairType(btn) {
+  document.querySelectorAll('.hair-type-btn').forEach(b => {
+    b.classList.remove('bg-plum', 'text-pearl', 'border-plum');
+    b.classList.add('text-ink/35', 'border-ink/10');
+  });
+  btn.classList.add('bg-plum', 'text-pearl', 'border-plum');
+  btn.classList.remove('text-ink/35', 'border-ink/10');
+  document.getElementById('b-hair-type').value = btn.dataset.hair;
+}
+
+// ---- WIG OPTION SELECTOR ----
+function selectWigOption(btn) {
+  document.querySelectorAll('.wig-opt-btn').forEach(b => {
+    b.classList.remove('bg-plum', 'text-pearl', 'border-plum');
+    b.classList.add('text-ink/35', 'border-ink/10');
+  });
+  btn.classList.add('bg-plum', 'text-pearl', 'border-plum');
+  btn.classList.remove('text-ink/35', 'border-ink/10');
+  document.getElementById('b-wig-option').value = btn.dataset.wig;
+}
+
+// ---- BOOKING SUBMIT ----
+function submitBooking(e) {
+  e.preventDefault();
+  document.getElementById('booking-btn-text').textContent = 'Processing...';
+
+  const name      = document.getElementById('b-name').value;
+  const phone     = document.getElementById('b-phone').value;
+  const email     = document.getElementById('b-email').value;
+  const service   = document.getElementById('b-service').value;
+  const date      = document.getElementById('b-date').value;
+  const time      = document.getElementById('b-time').value;
+  const hairType  = document.getElementById('b-hair-type').value;
+  const wigOption = document.getElementById('b-wig-option').value;
+  const notes     = document.getElementById('b-notes').value;
+
+  const message =
+`Hello MO luxury Hairs! 👑
+
+*NEW BOOKING RECEIVED*
+
+💇 *Service:* ${service}
+📅 *Date:* ${date}
+⏰ *Time:* ${time}
+🌿 *Hair Type:* ${hairType || 'Not specified'}
+💆 *Wig:* ${wigOption || 'Not specified'}
+
+👤 *Name:* ${name}
+📞 *Phone:* ${phone}
+📧 *Email:* ${email || 'Not provided'}
+📝 *Notes:* ${notes || 'None'}
+
+_Booked from LuxuryHairs.com_ 👑`;
+
+  setTimeout(() => {
+    window.open(`https://wa.me/2347076229524?text=${encodeURIComponent(message)}`, '_blank');
+    document.getElementById('booking-form').classList.add('hidden');
+    const success = document.getElementById('booking-success');
+    success.classList.remove('hidden');
+    success.classList.add('flex');
+    document.getElementById('booking-btn-text').textContent = 'Confirm Booking 👑';
+  }, 1200);
+}
+
+// ---- RESET BOOKING ----
+function resetBooking() {
+  document.getElementById('booking-form').reset();
+  document.getElementById('b-hair-type').value  = '';
+  document.getElementById('b-wig-option').value = '';
+  document.querySelectorAll('.hair-type-btn, .wig-opt-btn').forEach(b => {
+    b.classList.remove('bg-plum', 'text-pearl', 'border-plum');
+    b.classList.add('text-ink/35', 'border-ink/10');
+  });
+  document.getElementById('booking-form').classList.remove('hidden');
+  const success = document.getElementById('booking-success');
+  success.classList.add('hidden');
+  success.classList.remove('flex');
+}
+
+// Set min date to today
+document.addEventListener('DOMContentLoaded', () => {
+  const dateInput = document.getElementById('b-date');
+  if (dateInput) {
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.setAttribute('min', today);
+  }
+});
+
+
+// ---- WIG FILTER ----
+function filterWigs(category) {
+  document.querySelectorAll('.wig-card').forEach(card => {
+    card.style.display = (category === 'all' || card.dataset.wcat === category)
+      ? 'block' : 'none';
+    if (category === 'all' || card.dataset.wcat === category)
+      card.style.animation = 'fadeUp 0.4s ease forwards';
+  });
+
+  document.querySelectorAll('.wig-filter').forEach(btn => {
+    if (btn.dataset.wf === category) {
+      btn.classList.add('bg-plum', 'text-pearl', 'border-plum');
+      btn.classList.remove('text-ink/40', 'border-ink/15');
+    } else {
+      btn.classList.remove('bg-plum', 'text-pearl', 'border-plum');
+      btn.classList.add('text-ink/40', 'border-ink/15');
+    }
+  });
+}
+
+// ---- QUICK ORDER MODAL ----
+let currentProduct = '';
+let currentPrice   = '';
+
+function quickOrder(name, price) {
+  currentProduct = name;
+  currentPrice   = price;
+  document.getElementById('modal-product-name').textContent  = name;
+  document.getElementById('modal-product-price').textContent = price;
+  document.getElementById('quick-modal').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('quick-modal').classList.add('hidden');
+  document.body.style.overflow = '';
+}
+
+function submitQuickOrder(e) {
+  e.preventDefault();
+  document.getElementById('qo-btn').textContent = 'Sending...';
+
+  const name    = document.getElementById('qo-name').value;
+  const phone   = document.getElementById('qo-phone').value;
+  const address = document.getElementById('qo-address').value;
+  const length  = document.getElementById('qo-length').value;
+
+  const message =
+`Hello MO luxury Hairs! 👑
+
+*NEW WIG ORDER*
+
+💇 *Wig:* ${currentProduct}
+💰 *Price:* ${currentPrice}
+📏 *Length:* ${length}
+
+👤 *Name:* ${name}
+📞 *Phone:* ${phone}
+📍 *Address:* ${address}
+
+_Ordered from LuxuryHairs.com_`;
+
+  setTimeout(() => {
+    window.open(`https://wa.me/2347076229524?text=${encodeURIComponent(message)}`, '_blank');
+    closeModal();
+    document.getElementById('qo-btn').textContent = 'Order via WhatsApp 👑';
+    e.target.reset();
+  }, 1000);
+}
+
+document.getElementById('quick-modal').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeModal();
+});
+
+  // ---- LOADER ----
+  const loaderTexts = ['Loading...', 'Styling...', 'Almost Ready...', 'Welcome 👑'];
+  let loaderProgress = 0;
+  let loaderIdx = 0;
+
+  const loaderInt = setInterval(() => {
+    loaderProgress += Math.floor(Math.random() * 20 + 10);
+    if (loaderProgress > 100) loaderProgress = 100;
+    document.getElementById('loader-bar').style.width = loaderProgress + '%';
+    if (loaderIdx < loaderTexts.length - 1) {
+      loaderIdx++;
+      document.getElementById('loader-text').textContent = loaderTexts[loaderIdx];
+    }
+    if (loaderProgress >= 100) {
+      clearInterval(loaderInt);
+      setTimeout(() => {
+        const loader = document.getElementById('loader');
+        loader.style.opacity = '0';
+        loader.style.transform = 'scale(1.03)';
+        setTimeout(() => loader.style.display = 'none', 900);
+      }, 400);
+    }
+  }, 350);
+
+  // ---- NAVBAR SCROLL ----
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    const btn = document.getElementById('scroll-top');
+    if (btn) {
+      if (window.scrollY > 400) {
+        btn.classList.remove('opacity-0', 'translate-y-4');
+        btn.classList.add('opacity-100', 'translate-y-0');
+      } else {
+        btn.classList.add('opacity-0', 'translate-y-4');
+        btn.classList.remove('opacity-100', 'translate-y-0');
+      }
+    }
+  });
+
+  // ---- MOBILE MENU ----
+  const menuBtn    = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const menuIcon   = document.getElementById('menu-icon');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+    menuIcon.className = mobileMenu.classList.contains('open')
+      ? 'fas fa-times' : 'fas fa-bars';
+  });
+
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+    menuIcon.className = 'fas fa-bars';
+  }
+
+</script>
+
+</body>
+</html>
